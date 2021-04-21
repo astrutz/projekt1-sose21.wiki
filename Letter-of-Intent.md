@@ -1,5 +1,5 @@
 ## Notizen Alex
-* Handlungsfeld Lebensmittelverschwendung
+* Handlungsfeld Nachhaltiger Konsum
 * 8 bis 10% der weltweiten Treibhausgase entstehen durch verschwendete Lebensmittel
 * 52% der Lebensmittelverschwendung in Deutschland durch Haushalte
   * 6139 Tonnen (75kg pro Person), davon 2688 Tonnen(33kg pro Person) vermeidbar
