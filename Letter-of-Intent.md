@@ -1,3 +1,15 @@
+## Domäne und Handlungsfeld
+
+## Problemstellung
+
+## Ziel des Projektes
+
+## Relevanz
+
+## Methodologie und Literatur
+
+## Forschungsfrage
+
 ## Notizen Alex
 * Handlungsfeld Nachhaltiger Konsum
 * 8 bis 10% der weltweiten Treibhausgase entstehen durch verschwendete Lebensmittel
