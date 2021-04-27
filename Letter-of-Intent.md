@@ -16,7 +16,7 @@ Ziel des Projekts ist die Entwicklung eines Systems, welches die Lebensmittelver
 ## Relevanz
 Nach dem [UNEP Food Waste Index Report](https://www.unep.org/resources/report/unep-food-waste-index-report-2021) entstehen 8 bis 10% der weltweiten Treibhausgase durch Lebensmittel, die verschwendet worden sind. Somit wirkt sich eine Verringerung der Lebensmittelverschwendung auch auf die weltweiten Emissionen aus, die dadurch geringer ausfallen. Darüber hinaus kann ein geschaffenes Bewusstsein für die selbst verursachte Lebensmittelverschwendung dazu beitragen sich mit weiteren Aspekten des Umweltschutzes, wie beispielsweise nachhaltigere Anbaumethoden oder dem Kauf regionaler Lebensmittel, zu beschäftigen und so aus eigener Motivation heraus seinen eigenen Konsum nachhaltiger zu gestalten.
 
-## Methodologie
+## Vorgehensweise
 Grundlage der Arbeit ist eine ausführliche Recherche, die sich hauptsächlich mit der Domäne, aber auch mit angrenzenden Themengebieten, beschäftigen. Aufbauend auf diesen Recherchen sollen dann die Ursachen von Lebensmittelverschwendung ausgearbeitet werden.
 Somit können Hauptursachen besser identifiziert und durch abstrakte, technologiefreie Lösungsansätze eliminiert werden. Diese Abstraktion der Lösung kann folgend weiter spezifiziert und mit ausgewählter Technologie in Zusammenhang gebracht werden. Während diesem Prozess können zudem Ziele und die Vision des zu planenden Produktes festgelegt werden. Ist die Technologie ausgewählt, soll ein erster PoC umgesetzt werden.
 
