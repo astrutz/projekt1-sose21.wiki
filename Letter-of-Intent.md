@@ -1,5 +1,5 @@
 ## Domäne
-Mit vom _Institution einfügen_ etablierten Handlungsfeldern der _Nachhaltigkeitsentwicklung (das heißt anders meine ich)_ werden folgende Themen hervorgehoben:
+Mit den vom Bundesministerium für Umwelt, Naturschutz und nukleare Sicherheit etablierten Transformationsfeldern der Digitalisierung werden folgende Themen hervorgehoben:
 * Industrie 4.0 und Kreislaufwirtschaft
 * Mobilität
 * Nachhaltiger Konsum
