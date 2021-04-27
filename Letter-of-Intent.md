@@ -19,7 +19,7 @@ Nach dem [UNEP Food Waste Index Report](https://www.unep.org/resources/report/un
 ## Methodologie
 Grundlage der Arbeit ist eine ausführliche Recherche, die sich hauptsächlich mit der Domäne, aber auch mit angrenzenden Themengebieten, beschäftigen. Aufbauend auf diesen Recherchen sollen dann die Ursachen von Lebensmittelverschwendung ausgearbeitet werden.
 Somit können Hauptursachen besser identifiziert und durch abstrakte, technologiefreie Lösungsansätze eliminiert werden. Diese Abstraktion der Lösung kann folgend weiter spezifiziert und mit ausgewählter Technologie in Zusammenhang gebracht werden. Während diesem Prozess können zudem Ziele und die Vision des zu planenden Produktes festgelegt werden.
-Ist die Technologie ausgewählt, können erste theoretische Prototypen geplant werden.
+Ist die Technologie ausgewählt, soll ein erster PoC umgesetzt werden.
 
 Die spezifischen, einzelnen Schritte sollen in einem Projektplan festgehalten werden.
 
