@@ -1,6 +1,6 @@
 Die Marktrecherche wird anhand einer Claims Analysis durchgeführt.
 
-## Lösungen auf dem Markt
+## Ausgearbeitete Paper
 * [FIM: Kühlschrankinventarisierung](https://ieeexplore.ieee.org/document/9211142)
 * [Kantinenscreens: Bildschirme in Kantinen zur Anzeige der weggeworfenen Lebensmittel](https://ieeexplore.ieee.org/document/8752997)
 * [eBin: Messung der weggeworfenen Lebensmittel in einem Studentenwohnheim](https://ieeexplore.ieee.org/document/7562694)
@@ -11,5 +11,12 @@ Die Marktrecherche wird anhand einer Claims Analysis durchgeführt.
 * [PittGrub: Automatische Verteilung von überschüssigen Lebensmitteln an bedürftige Studenten](https://dl.acm.org/doi/10.1145/3219819.3219836)
 * [Save the Kiwi: System zur Überwachung und Bewertung der persönlichen Lebensmittelverschwendung](https://dl.acm.org/doi/10.1145/3027063.3053192)
 * [Airshare: Tauschbörse für überschüssige Lebensmittel, versendet per Drone](https://dl.acm.org/doi/10.1145/3152771.3154859)
+
+## Lösungen auf dem Markt
+* [Magic Fridge](https://www.frigomagic.com/en/)
+* [Too good to go](https://toogoodtogo.de/de)
+* [ResQ Club](https://www.resq-club.com/)
+* [Etepetete](https://etepetete-bio.de/)
+* [Zu gut für die Tonne](https://www.zugutfuerdietonne.de/)
 
 ## Claims Analysis
