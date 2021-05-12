@@ -3,6 +3,8 @@
 [Letter of Intent](Letter-of-Intent)  
 [Projektplan](Projektplan)
 ## Problemanalyse
+[Marktrecherche](Marktrecherche)  
+[Nutzungsproblem](Nutzungsproblem)
 ## Domänenanalyse
 ## Kontextspezifikation
 
