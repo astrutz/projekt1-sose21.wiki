@@ -1,0 +1,1 @@
+Die Marktrecherche wird anhand einer Claims Analysis durchgeführt.
