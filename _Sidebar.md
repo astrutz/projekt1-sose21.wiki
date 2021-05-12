@@ -1,4 +1,4 @@
-# Meilenstein 1
+# Meilenstein 1: Domäne, Problem und Kontext
 ## Projektauftakt
 [Letter of Intent](Letter-of-Intent)  
 [Projektplan](Projektplan)
