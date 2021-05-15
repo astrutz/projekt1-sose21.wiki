@@ -13,11 +13,17 @@ Die Marktrecherche wird anhand einer Claims Analysis durchgeführt.
 * [Airshare: Tauschbörse für überschüssige Lebensmittel, versendet per Drone](https://dl.acm.org/doi/10.1145/3152771.3154859)
 
 ## Lösungen auf dem Markt
-* [Magic Fridge](https://www.frigomagic.com/en/)
-* [Too good to go](https://toogoodtogo.de/de)
-* [ResQ Club](https://www.resq-club.com/)
-* [Etepetete](https://etepetete-bio.de/)
-* [Zu gut für die Tonne](https://www.zugutfuerdietonne.de/)
+* [Magic Fridge: Kühlschrankinventarisierung mit Rezeptvorschlägen](https://www.frigomagic.com/en/)
+* [Too good to go: Verteilung von Resten in Restaurants](https://toogoodtogo.de/de)
+* [ResQ Club: Verteilung von Resten in Restaurants](https://www.resq-club.com/)
+* [Etepetete: Online Shop für Lebensmittel, die ästhetischen Gründen im Einzelhandel nicht vertrieben werden](https://etepetete-bio.de/)
+* [Zu gut für die Tonne: Informationsportal zur Lebensmittelverschwendung](https://www.zugutfuerdietonne.de/)
 
 ## Claims Analysis
 Im Folgenden werden die aufgelisteten Lösungen und Ansätze kategorisiert und einer Claims Analysis unterzogen. Hierzu werden die positiven und negativen Aspekte aufgelistet und mit einer Priorität (niedrig, mittel, hoch) versehen.
+
+| Produkt | Kategorie | Kategorienr. |
+|---------|-----------|--------------|
+| fds     | dd        | dd           |
+| sdf     | dd        | d            |
+| sdf     | df        | sdf          |
