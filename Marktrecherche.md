@@ -37,7 +37,7 @@ Im Folgenden werden die aufgelisteten Lösungen und Ansätze kategorisiert und e
 |-----------|----------------------------------------------------------------------|-----------|
 | 2, 5      | Benötigte Mengen können beim Einkauf besser abgeschätzt werden       |           |
 | 1         | Lagermöglichkeiten können beim Einkauf besser eingeschätzt werden    |           |
-| 1, 4, 5   | Bereits vorhandene Lebensmittel werden nicht vergessen               |           |
+| 1, 4, 5   | Bereits vorhandene Lebensmittel werden nicht vergessen/übersehen     |           |
 | 3, 5      | Es werden passende Portionsgrößen gekauft                            |           |
 | 2, 5      | Nebenprodukte in der Zubereitung können öfter verwendet werden       |           |
 | 2, 3, 5   | "Außer-Haus"-Verzehr kann dokumentiert und eingeplant werden         |           |
