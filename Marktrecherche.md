@@ -35,14 +35,14 @@ Im Folgenden werden die aufgelisteten Lösungen und Ansätze kategorisiert und e
 ### Positive Aspekte
 | Kategorie | Aspekt                                                               | Priorität |
 |-----------|----------------------------------------------------------------------|-----------|
-| 2, 5      | Benötigte Mengen können beim Einkauf besser abgeschätzt werden       |           |
-| 1         | Lagermöglichkeiten können beim Einkauf besser eingeschätzt werden    |           |
-| 1, 4, 5   | Bereits vorhandene Lebensmittel werden nicht vergessen/übersehen     |           |
-| 3, 5      | Es werden passende Portionsgrößen gekauft                            |           |
-| 2, 5      | Nebenprodukte in der Zubereitung können öfter verwendet werden       |           |
-| 2, 3, 5   | "Außer-Haus"-Verzehr kann dokumentiert und eingeplant werden         |           |
-| 5         | Über richtige Lagerung und Konservierung wird informiert             |           |
-| 3         | Noch haltbare, aber nicht verkaufbare Lebensmittel werden konsumiert |           |
+| 2, 5      | Benötigte Mengen können beim Einkauf besser abgeschätzt werden       | hoch      |
+| 1         | Lagermöglichkeiten können beim Einkauf besser eingeschätzt werden    | mittel    |
+| 1, 4, 5   | Bereits vorhandene Lebensmittel werden nicht vergessen/übersehen     | hoch      |
+| 3, 5      | Es werden passende Portionsgrößen gekauft                            | hoch      |
+| 2, 5      | Nebenprodukte in der Zubereitung können öfter verwendet werden       | mittel    |
+| 2, 3, 5   | "Außer-Haus"-Verzehr kann dokumentiert und eingeplant werden         | niedrig   |
+| 5         | Über richtige Lagerung und Konservierung wird informiert             | niedrig   |
+| 3         | Noch haltbare, aber nicht verkaufbare Lebensmittel werden konsumiert | mittel    |
 
 ### Negative Aspekte
 | Kategorie  | Aspekt                                                                                        | Priorität |
