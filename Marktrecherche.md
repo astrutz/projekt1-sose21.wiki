@@ -24,6 +24,6 @@ Im Folgenden werden die aufgelisteten Lösungen und Ansätze kategorisiert und e
 
 | Produkt | Kategorie | Kategorienr. |
 |---------|-----------|--------------|
-| fds     | dd        | dd           |
+| fds     | Kü        | dd           |
 | sdf     | dd        | d            |
 | sdf     | df        | sdf          |
