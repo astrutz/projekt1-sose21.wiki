@@ -22,8 +22,16 @@ Die Marktrecherche wird anhand einer Claims Analysis durchgeführt.
 ## Claims Analysis
 Im Folgenden werden die aufgelisteten Lösungen und Ansätze kategorisiert und einer Claims Analysis unterzogen. Hierzu werden die positiven und negativen Aspekte aufgelistet und mit einer Priorität (niedrig, mittel, hoch) versehen.
 
-| Produkt | Kategorie | Kategorienr. |
-|---------|-----------|--------------|
-| fds     | Kü        | dd           |
-| sdf     | dd        | d            |
-| sdf     | df        | sdf          |
+### Kategorisierung
+
+| Nr. | Kategorie                                            | Produkte                                                        |
+|-----|------------------------------------------------------|-----------------------------------------------------------------|
+| 1   | Kühlschrankinventarisierung                          | FIM, Save the Kiwi, Magic Fridge                                |
+| 2   | Messung und Visualisierung der eigenen Verschwendung | Kantinenscreens, eBin, IoT-basierte Anzeige, SGWC               |
+| 3   | Tauschbörsen, Verteilsysteme und Online-Shops        | FoodX, PittGrub, AirShare, Too good to go, ResQ Club, Etepetete |
+| 4   | Sortierung und Kategorisierung von Lebensmitteln     | Color coding                                                    |
+| 5   | Informationssysteme und Rezeptvorschläge             | Save the Kiwi, Magic Fridge, Zu gut für die Tonne               |
+
+### Positive Aspekte
+
+### Negative Aspekte
