@@ -45,3 +45,16 @@ Im Folgenden werden die aufgelisteten Lösungen und Ansätze kategorisiert und e
 | 3         | Noch haltbare, aber nicht verkaufbare Lebensmittel werden konsumiert |           |
 
 ### Negative Aspekte
+| Kategorie  | Aspekt                                                                                        | Priorität |
+|------------|-----------------------------------------------------------------------------------------------|-----------|
+| 1, 2       | Mehraufwand durch Dokumentation von gekauften, verbrauchten oder verschwendeten Lebensmitteln |           |
+| 1, 2, 4    | Keine aktive Unterstützung bei der Verwendung von Lebensmitteln                               |           |
+| 1, 2       | Datenschutzrechtliche Risiken                                                                 |           |
+| 3          | Erzeugung von ungeplanten Lebensmittelkäufen                                                  |           |
+| 4          | Keine beim Einkauf nutzbare Lösung                                                            |           |
+| 1, 2, 3, 4 | Keine Information oder Beratung zur eigenen Lebensmittelverschwendung                         |           |
+| 1, 2, 3    | Keine Information oder Beratung zur Lagerung von Lebensmitteln                                |           |
+| 3          | Zusätzliche Kosten                                                                            |           |
+| 4          | Mehraufwand bei der Sortierung und Lagerung von Lebensmitteln                                 |           |
+| 5          | Keine aktive Unterstützung beim Einkauf von Lebensmitteln                                     |           |
+| 1, 2, 3, 4 | Keine aktive Unterstützung bei der Auswahl von Portionsgrößen                                 |           |
