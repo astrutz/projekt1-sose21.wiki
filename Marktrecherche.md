@@ -33,5 +33,15 @@ Im Folgenden werden die aufgelisteten Lösungen und Ansätze kategorisiert und e
 | 5   | Informationssysteme und Rezeptvorschläge             | Save the Kiwi, Magic Fridge, Zu gut für die Tonne               |
 
 ### Positive Aspekte
+| Kategorie | Aspekt                                                               | Priorität |
+|-----------|----------------------------------------------------------------------|-----------|
+| 2, 5      | Benötigte Mengen können beim Einkauf besser abgeschätzt werden       |           |
+| 1         | Lagermöglichkeiten können beim Einkauf besser eingeschätzt werden    |           |
+| 1, 4, 5   | Bereits vorhandene Lebensmittel werden nicht vergessen               |           |
+| 3, 5      | Es werden passende Portionsgrößen gekauft                            |           |
+| 2, 5      | Nebenprodukte in der Zubereitung können öfter verwendet werden       |           |
+| 2, 3, 5   | "Außer-Haus"-Verzehr kann dokumentiert und eingeplant werden         |           |
+| 5         | Über richtige Lagerung und Konservierung wird informiert             |           |
+| 3         | Noch haltbare, aber nicht verkaufbare Lebensmittel werden konsumiert |           |
 
 ### Negative Aspekte
