@@ -20,3 +20,4 @@ Die Marktrecherche wird anhand einer Claims Analysis durchgeführt.
 * [Zu gut für die Tonne](https://www.zugutfuerdietonne.de/)
 
 ## Claims Analysis
+Im Folgenden werden die aufgelisteten Lösungen und Ansätze kategorisiert und einer Claims Analysis unterzogen. Hierzu werden die positiven und negativen Aspekte aufgelistet und mit einer Priorität (niedrig, mittel, hoch) versehen.
