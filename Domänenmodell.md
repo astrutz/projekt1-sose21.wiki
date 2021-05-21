@@ -6,5 +6,5 @@ Die Domäne rund um Foodwaste in privaten Haushalten kann sehr gut durch ein Dom
 
 ## Domänenmodell
 
-<img src="https://github.com/astrutz/projekt1-sose21/blob/master/docs/Domain-modell.png" width="500">
+<img src="https://github.com/astrutz/projekt1-sose21/blob/master/docs/Domain-modell.png">
 
