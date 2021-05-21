@@ -11,3 +11,5 @@ Im Folgenden soll eine erste Risikoanalyse durchgeführt werden. Ein Risiko wird
 |(5) System steht im Gegensatz zu Werten bestimmter Personen | System wurde ohne Rücksicht auf bestimmte Personen entwickelt  | System wird von wenigeren Menschen genutzt  | 
 
 ## Risikomatrix
+
+<img src="https://github.com/astrutz/projekt1-sose21/blob/master/docs/Risikomatrix.png" width="500">
