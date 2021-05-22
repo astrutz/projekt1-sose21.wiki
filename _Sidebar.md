@@ -5,7 +5,11 @@
 ### Problemanalyse
 [Marktrecherche](Marktrecherche)  
 [Nutzungsproblem](Nutzungsproblem)
+
 ### Domänenanalyse
+[Domänenmodell](Domänenmodell)
+[Risikoanalyse](Risikoanalyse)
+
 ### Kontextspezifikation
 
 ## Meilenstein 2
