@@ -10,6 +10,7 @@
 [Domänenmodell](Domänenmodell)  
 [Prozessmodell](Prozessmodell)  
 [Risikoanalyse](Risikoanalyse)
+[Stakeholderanalyse](Stakeholderanalyse)
 
 ### Kontextspezifikation
 
