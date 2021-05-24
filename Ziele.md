@@ -4,8 +4,8 @@ Ziele abgeleitet werden. Danach werden die operativen Ziele definiert. Sowohl di
 taktischen als auch operativen Ziele können aus einem oder mehreren Zielen der
 jeweils höheren Stufe abgeleitet werden
 
-# Strategische Ziele
+## Strategische Ziele
 
-# Taktische Ziele
+## Taktische Ziele
 
-# Operative Ziele
+## Operative Ziele
