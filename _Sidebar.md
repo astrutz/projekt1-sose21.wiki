@@ -2,9 +2,10 @@
 ### Projektauftakt
 [Letter of Intent](Letter-of-Intent)  
 [Projektplan](Projektplan)
+
 ### Problemanalyse
+[Nutzungsproblem](Nutzungsproblem)  
 [Marktrecherche](Marktrecherche)  
-[Nutzungsproblem](Nutzungsproblem)
 
 ### Domänenanalyse
 [Domänenmodell](Domänenmodell)  
