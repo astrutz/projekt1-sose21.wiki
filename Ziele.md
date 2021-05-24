@@ -2,9 +2,8 @@ Im Folgenden werden die konkreten Ziele des Projektes hierarchisch dargestellt. 
 
 ## Strategische Ziele
 
-1. **Reduzierung der Lebensmittelverschwendung**  
-Wie schon in anderen Artefakten erwähnt sind viele Lebensmittelabfälle vermeidbar. Die anfallenden Mengen an produzierten Lebensmitteln belasten die
-Entsorgungssysteme. Somit muss dieses Ziel erreicht werden.
+1. **Reduzierung der privaten Lebensmittelverschwendung**  
+Wie schon in anderen Artefakten erwähnt sind 35% der Lebensmittelabfälle vermeidbar. Die anfallenden Mengen an weggeworfenen Lebensmitteln belasten zudem die Entsorgungssysteme und haben einen Effekt auf den Klimawandel. Somit muss dieses Ziel erreicht werden.
 
 ## Taktische Ziele
 
