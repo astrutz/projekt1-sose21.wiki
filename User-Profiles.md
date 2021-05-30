@@ -1,5 +1,3 @@
-# User Profiles
-
 Um die identifizierten Stakeholdergruppen visualisieren zu können und um die Erfordernisse und Anforderungen der Benutzergruppen ausfindig zu machen, wurde eine Nutzeranalyse durchgeführt. In der bereits durchgeführten Stakeholderanalyse konnten bereits folgende Benutzergruppen festgelegt werden:
 * Privater Benutzer/Verschwender
 * Lebensmittelverkäufer/Gewerblicher Verschwender
