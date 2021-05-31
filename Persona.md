@@ -75,3 +75,79 @@ Hobbies: Gartenarbeit, Tennis, Pilates
 Charaktereigenschaften: lebensfroh, perfektionistisch, ordentlich, gesellig
 
 Fiona Roth ist der Liebe willen vor 25 Jahren nach Lindlar gezogen. Früher wohnte sie in der Nähe von Cuxhaven, doch die Brieffreundschaft mit ihrem Theo entwickelte sich zu seiner ausgewachsenen Beziehung. Kurz darauf kam auch Tochter Julia zur Welt, doch mittlerweile ist die 19jährige aus ihrem Elternhaus ausgezogen, kommt ihre Eltern aber jedes Wochenende besuchen. Eingezogen ist dafür Fionas Mutter Heike, die nach einem leichten Schlaganfall nicht mehr allein leben wollte. Eigentlich wäre die Idylle des, zumindest am Wochenende, Mehr-Generationen-Haushalts perfekt, wäre es nicht für Heikes spontanen Kochanfälle. Die Rentnerin weiß nach ihrem Schlaganfall kaum etwas mit sich anzufangen, weshalb sie immer wenn ihre Enkelin vorbeischaut, aber leider, auch wenn sie eine bestimmte Mahlzeit haben möchte, ein großes Essen kocht. Fiona quält der Gedanke das viele Essen regelmäßig hinauswerfen zu müssen, weil ihre Mutter einfach viel zu viel und auch etwas zu viel gestandene Hausmannskost für den Geschmack der restlichen Haushaltsmitglieder, kocht. Fiona wünscht sich wieder mehr Kontrolle in ihrer Küche zu erlangen und alles gekochte Essen wieder essen zu können und nicht wegwerfen zu müssen.
+
+## Persona 5 (Lebensmittelverkäufer/Gewerblicher Verschwender)
+Name: Merle Wiemers
+
+Alter: 28 Jahre
+
+Beruf: Restaurantbesitzerin & Köchin
+
+Wohnort: Köln Belgisches Viertel
+
+Familie: ledig, keine Kinder
+
+Technologie: PC, Smartphone, Tablet (alltagstauglicher Umgang mit allen Geräten)
+
+Hobbies: Spinning, Wochenmarkteinkäufe, Malen
+
+Charaktereigenschaften: spontan, abenteuerlustig, teamfähig, motiviert
+
+Merle Wiemers wohnt mit ihrer Katze Nora im Belgischen Viertel in Köln, in dem sie auch ein kleines Restaurant besitzt. Seit vier Jahren betreibt sie ihr Lokal erfolgreich und mit viel Liebe. Neben ihrer Arbeit geht sie gerne einkaufen, besonders der wöchentliche Schlendern über den Markt hat es ihr angetan, denn sie liebt es vor allem lokale und saisonale Zutaten für ihre Kreationen zu verwenden. Leider ist ihr in der letzten Zeit vermehrt aufgefallen, dass sie trotzdem die Menge an Lebensmittelabfällen, die in ihrer Restaurantküche anfallen, nicht nachhaltig reduzieren kann. Auch ihre MitarbeiterInnen haben ihr gegenüber bereits ähnliche Anliegen vorgebracht. Daher möchte sie einen Weg finden ihre generelle Abfallmenge auch durch unkonventionelle Wege zu verringern.
+
+## Persona 6 (Lebensmittelhersteller/Produktionskette)
+Name: Heiko Zähle
+
+Alter: 52
+
+Beruf: Landwirt
+
+Wohnort: Olpe
+
+Familie: ledig, keine Kinder, bewirtschaftet den Hof zusammen mit Bruder Stefan Zähle (56)
+
+Technologie: Smartphone (alltagstauglicher Umgang)
+
+Hobbies: segeln, radwandern, stricken
+
+Charaktereigenschaften: umweltbewusst, kritisch, zuverlässig, gesellig
+
+Heiko ist Landwirt mit Herz und Seele. Den Hof seiner Großeltern bestellt er mit seinem Bruder Stefan in beschaulichen Olper Umland bereits in 3. Generation. Er hat in den letzten zwei Jahrzehnten den Umschwung auf Bio-Lebensmittel und umweltfreundlichem Anbau und Viehzucht hautnah miterlebt und hat den Hof bereits mit teuren Investitionen für die heutige Zeit wettbewerbsfähig gemacht. Neben der Hofarbeit engagiert Heiko sich auch in lokalen Vereinen für den Wandel hin zu mehr Umweltbewusstsein und Nachhaltigkeit, besonders bei der Ernährung. Hier lebt er nach dem Credo seines Großvaters und Vaters, die beide immer die vollumfängliche Verarbeitung von Tieren und Ackerpflanzen, zur maximalen Verminderung von Abfällen bei der Lebensmittelproduktion, predigten. Der Landwirt freut sich über jede Initiative und Unternehmungen, die genau diesen oder ähnliche Ansätze verfolgen.
+
+## Persona 7 (Externe Unterstützer)
+Name: Yannik Kohl
+
+Alter: 38 Jahre
+
+Beruf: Lokalpolitiker
+
+Wohnort: Overath
+
+Familie: ledig, keine Kinder
+
+Technologie: verschiedene Apple-Geräte, benötigt die Geräte zur Berufsausübung, guter Umgang mit fast allen Geräten
+
+Hobbies: Reisen, Schwimmen, Squash spielen, sich über aktuelles informieren
+
+Charaktereigenschaften: durchsetzungsfähig, selbstbewusst, entscheidungsfreudig, ehrgeizig
+
+Yannik ist in Overath aufgewachsen und wollte bereits seit er ein Kind ist die Welt verändern. Da er schon früh bemerkte, wie durchsetzungsfähig und entscheidungsfreudig er ist hat er sich für die Laufbahn des Politikers entschieden. Dort engagiert er sich vor allem für die Umsetzung von Maßnahmen für ein sozialeres Miteinander und Initiativen gegen den Klimawandel.  Für letzteres ist er sogar Vorsitzender des zugehörigen Kreisausschusses. Der 38jährige versucht sich dafür immer up-to-date in Bezug auf alle möglichen Trends zu halten und hat durch seine Herangehensweise eine relativ große Wählerschaft. Allerdings durfte er durch seine Arbeit im Ausschuss auch die Gegenseite in Form der Lebensmittelhersteller und Lebensmittelverkäufer sowie deren große Lobby kennenlernen. Yanniks größtes Anliegen ist es vor allem Aufmerksamkeit für das Thema der Lebensmittelverschwendung zu generieren, dabei aber keine Wählerstimmen zu verlieren.
+
+## Persona 8 (Externe Unterstützer)
+Name: Mario Lukasiewicz
+
+Alter: 67 Jahre
+
+Beruf: Rentner, ehrenamtlicher Helfer in einer Tafel
+
+Wohnort: Gummersbach
+
+Familie: verheiratet, vier erwachsene Kinder
+
+Technologie: Smartphone
+
+Hobbies: Fußball schauen, wandern, ehrenamtlich tätig sein
+
+Charaktereigenschaften: gewissenhaft, zuverlässig, empathisch, hilfsbereit
+
+Mario Lukasiewicz lebt mit seiner Frau Ludmilla in Gummersbach. Seine vier Kinder sind bereits vor Jahren ausgezogen und kommen gelegentlich mit den Enkeln zu Besuch. Seit seiner Rente unterstützt Mario als ehrenamtlicher Helfer in der Gummersbacher Tafel. Er ist dafür zuständig einerseits Essenspakete für die schnelle Ausgabe zu packen, als auch die Supermärkte für kurz vor Ablauf stehende Lebensmittel anzufahren. Der 67jährige und seine Frau spenden selbst auch Lebensmittel an die Tafel, von denen sie wissen, dass sie diese nicht mehr selbst vor Ablauf oder Schlechtwerden konsumieren können. So fällt bei ihnen zuhause kaum Lebensmittelabfälle an, allerdings liegt es Mario sehr am Herzen diesen Lebensstil auch anderen Menschen zu vermitteln, damit das wertvolle Essen kurz vor Ablaufdatum einem guten Zweck zugeführt und der eigene ökologische Fußabdruck gesenkt wird. Leider vermisst er zur Zeit clevere Initiativen oder Projekte, die dieses Problem angehen.
