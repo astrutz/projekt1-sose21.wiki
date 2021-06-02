@@ -1,34 +1,33 @@
-	• Thünen-Institut: Schmidt, Thomas G., Dr. (thuenen.de)
-		○ Thünen-Institut, Analyse der Agrar- und Ernährungswirtschaft
-		○ Fokus auf Verschwendung in der Produktionskette
-		○ ReFoWas: Recuce Food Waste - Thünen-Institut: Lebensmittelabfälle reduzieren (REFOWAS) (thuenen.de)
-	• Verbraucherzentrale NRW
-		○ Kein konkreter Ansprechpartner
-		○ Schulen gegen Verwendung
-	• Dialogforum private Haushalte
-		○ SlowFood Deutschland
-			§ Sven Johannsen | XING
-			§ Tanja Moreno Aviles
-		○ Ecologic Institute
-			§ Stephanie Wunder | LinkedIn
-			§ Publikation: Policies against Consumer Food Waste | Ecologic Institut
-	• Filialleiter lokaler Supermärkte
-		○  Marcel Sauermann | XING
-			§ Abteilungsleiter Einkauf
-		○ Jean-Philipp Siegers | XING
-			§ Marktleiter
-		○ Dominic Aigner | XING
-			§ Supply Chain Manager
-		○ Christine Alfken | XING
-			§ Referentin Nachhaltigkeit Ware
-		○ Markus Dienberg | XING
-			§ Inhaber/Filialleiter
-		○ Tane Jasarevic | XING
-			§ Filialleiter
-		○ Jonas Jendreiko | XING
-Bezirksmanager
+## Ansprechpartner für digitale Lösungen
 
+## Ansprechpartner aus Instituten/Einrichtungen
+* [Dr. Thomas Schmidt](https://www.thuenen.de/de/ma/personal/wissenschaftliches-personal/dr-thomas-g-schmidt/)  
+  * Thünen-Institut
+  * ReFoWas: [Reduce Food Waste](https://www.thuenen.de/de/institutsuebergreifende-projekte/lebensmittelabfaelle-reduzieren-refowas/?no_cache=1) (Projektleiter)
+  * ➡ **Svend ruft an/schickt Mail**
+* Verbraucherzentrale NRW
+  * Kein konkreter Ansprechpartner
+  * ➡ **Erstmal außen vor**
+* [Sven Johannsen](https://www.xing.com/profile/Sven_Johannsen2/cv)
+  * SlowFood Deutschland GmbH
+  * Aktivist gegen Food Waste
+  * ➡ **Jan kontaktiert per XING**
+* [Stephanie Wunder](https://www.linkedin.com/in/stephanie-wunder-23723911/)
+  * Ecologic Institute
+  * Publikation: [Policies against Consumer Food Waste](https://www.ecologic.eu/de/16395)
+  * ➡ **Erstmal außen vor**
 
-- Frederic Maximilian Knaudt: (PicNic Founding Team) https://www.linkedin.com/in/fredericknaudt/?originalSubdomain=de
-- Matthias Berger: (Gründer und Inhaber Veggie Specials) info@veggie-specials.com https://www.linkedin.com/in/matthias-beuger-5b892813b/?originalSubdomain=de
-- Franziska Lienert: (Too Good To Go) https://www.linkedin.com/in/franziska-lienert-42984791/?miniProfileUrn=urn%3Ali%3Afs_miniProfile%3AACoAABOGJaEBbzRUJBbzk1GXhYY_xYujP-wmHvw
+## Ansprechpartner aus dem Einzelhandel
+* [Dominic Aigner](https://www.xing.com/profile/Dominic_Aigner2/cv)
+  * Supply Chain Analytics Manager
+  * REWE Group
+  * ➡ **Alex kontaktiert per XING**
+* [Markus Dienberg](https://www.xing.com/profile/Markus_Dienberg/cv)
+  * Filialleiter und Inhaber
+  * REWE Dienberg EH oHG
+  * ➡ **Alex kontaktiert per XING**
+* [Jonas Jendreiko](https://www.xing.com/profile/Jonas_Jendreiko/cv)
+  * Bezirksmanager
+  * REWE Dortmund SE & Co. KG
+  * ➡ **Alex kontaktiert per XING**
+
