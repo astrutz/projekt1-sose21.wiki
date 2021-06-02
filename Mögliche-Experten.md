@@ -27,3 +27,8 @@
 			§ Filialleiter
 		○ Jonas Jendreiko | XING
 Bezirksmanager
+
+
+- Frederic Maximilian Knaudt: (PicNic Founding Team) https://www.linkedin.com/in/fredericknaudt/?originalSubdomain=de
+- Matthias Berger: (Gründer und Inhaber Veggie Specials) info@veggie-specials.com https://www.linkedin.com/in/matthias-beuger-5b892813b/?originalSubdomain=de
+- Franziska Lienert: (Too Good To Go) https://www.linkedin.com/in/franziska-lienert-42984791/?miniProfileUrn=urn%3Ali%3Afs_miniProfile%3AACoAABOGJaEBbzRUJBbzk1GXhYY_xYujP-wmHvw
