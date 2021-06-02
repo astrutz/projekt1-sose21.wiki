@@ -27,6 +27,19 @@ Bei unseren Recherchen ist uns ihr Produkt aufgefallen und wir hätten großes I
 Mit freundlichen Grüßen,
 yx
 
+### Version 3
+Sehr geehrte/r Herr/ Frau xy,
+
+mein Name ist -Name- und ich bin Teil eines Studierenden-Teams an der Th-Köln, welches derzeit an einem Projekt arbeiten, dessen Ziel die Verminderung von Food-Waste ist.
+Zu diesen Zwecken führen wir Interviews mit Experten aus der Domäne durch und sind bei der Domänenrecherche auf Sie gestoßen.
+
+Aus diesem Grund würden wir sehr gerne mit ihnen ein unbefangenes, einfaches Interview durchführen. Dieses würde am 07.06.2021 um 18.00 stattfinden.
+
+Wir würden uns sehr freuen, sie remote befragen zu dürfen und freuen uns über eine Rückmeldung Ihrerseits.
+
+Mit freundlichen Grüßen,
+XX
+
 
 ## Shorttext
 
