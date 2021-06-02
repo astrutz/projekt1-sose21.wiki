@@ -18,7 +18,7 @@ xy
 
 ### Version 2
 
-Sehr geehrter Herr/Frau xy,
+Sehr geehrte/r Herr/Frau xy,
 
 mein Name ist -Name- und wir suchen im Rahmen einer Studienarbeit im Master Personen, die sich mit dem Thema „Food Waste“ auseinandersetzen und sich bereiterklären würden, ein Interview mit uns zu vereinbaren. 
 
