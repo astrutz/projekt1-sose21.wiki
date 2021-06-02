@@ -1,5 +1,7 @@
 ## Mail
 
+### Version 1
+
 Guten Tag Herr/Frau xy,
 
 wir sind eine Gruppe von drei Studierenden an der TH Köln, die sich mit dem Thema "Food Waste in Privathaushalten" beschäftigen und versuchen eine digitale Lösung in diesem Szenario zu entwickeln.
@@ -11,6 +13,8 @@ Daher würden wir uns über eine baldige Rückmeldung Ihrerseits freuen.
 Mit freundlichen Grüßen
 xy
 
+
+### Version 2
 
 Sehr geehrter Herr/Frau xy,
 
