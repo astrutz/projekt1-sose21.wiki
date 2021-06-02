@@ -4,15 +4,15 @@ Als Experten wurden Ansprechpartner aus drei Domänen ausgewählt: Teilhaber von
 * [Franziska Lienert](https://www.linkedin.com/in/franziska-lienert-42984791/?miniProfileUrn=urn%3Ali%3Afs_miniProfile%3AACoAABOGJaEBbzRUJBbzk1GXhYY_xYujP-wmHvw)
   * Too Good To Go
   * Aktivistin gegen Food Waste 
-  * ➡ **Jan kontaktiert per LinkedIn**
+  ➡ **Jan kontaktiert per LinkedIn**
 * [Matthias Beuger](https://www.linkedin.com/in/matthias-beuger-5b892813b/?originalSubdomain=de)
   * Inhaber Veggie Specials
   * Aktivist gegen Food Waste 
-  * ➡ **Erstmal außen vor**
+  ➡ **Erstmal außen vor**
 * [Frederic Maximilian Knaudt](https://www.linkedin.com/in/fredericknaudt/?originalSubdomain=de)
   * PicNic Founder Team
   * Aktivist gegen Food Waste 
-  * ➡ **Erstmal außen vor**
+  ➡ **Erstmal außen vor**
 
 
 ## Ansprechpartner aus Instituten/öffentliche Einrichtungen
