@@ -1,4 +1,6 @@
-## Ansprechpartner für digitale Lösungen
+Als Experten wurden Ansprechpartner aus drei Domänen ausgewählt: Teilhaber von digitalen Lösungen zur Vermeidung der Lebensmittelverschwendung, Institute/öffentliche Einrichtungen, die sich mit dem Thema Lebensmittelverschwendung beschäftigen und Ansprechpartner aus dem Einzelhandel, die mit Einkauf/Verkauf und Verschwendung konfrontiert sind.
+
+## Teilhaber von digitalen Lösungen
 * [Franziska Lienert](https://www.linkedin.com/in/franziska-lienert-42984791/?miniProfileUrn=urn%3Ali%3Afs_miniProfile%3AACoAABOGJaEBbzRUJBbzk1GXhYY_xYujP-wmHvw)
   * Too Good To Go
   * Aktivistin gegen Food Waste 
@@ -13,7 +15,7 @@
   * ➡ **Erstmal außen vor**
 
 
-## Ansprechpartner aus Instituten/Einrichtungen
+## Ansprechpartner aus Instituten/öffentliche Einrichtungen
 * [Dr. Thomas Schmidt](https://www.thuenen.de/de/ma/personal/wissenschaftliches-personal/dr-thomas-g-schmidt/)  
   * Thünen-Institut
   * ReFoWas: [Reduce Food Waste](https://www.thuenen.de/de/institutsuebergreifende-projekte/lebensmittelabfaelle-reduzieren-refowas/?no_cache=1) (Projektleiter)  
