@@ -32,15 +32,15 @@
   ➡ **Alex kontaktiert per XING**
 * [Marcel Sauermann](https://www.xing.com/profile/Marcel_Sauermann2/cv)
   * Bezirksmanager
-  * Friedhelm Dornseifer GmbH & Co. KG
+  * Friedhelm Dornseifer GmbH & Co. KG  
   ➡ **Erstmal außen vor**
 * [Jean-Philipp Siegers](https://www.xing.com/profile/JeanPhilipp_Siegers/cv)
   * Marktleiter
-  * Friedhelm Dornseifer GmbH & Co. KG
+  * Friedhelm Dornseifer GmbH & Co. KG  
   ➡ **Erstmal außen vor**
 * [Christine Alfken](https://www.xing.com/profile/Christine_Alfken/cv)
   * Referentin Nachhaltigkeit Ware
-  * REWE Group
+  * REWE Group  
   ➡ **Erstmal außen vor**
 * [Tane Jasarevic](https://www.xing.com/profile/Tane_Jasarevic/cv)
   * Filialleiter
