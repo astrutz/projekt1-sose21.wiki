@@ -1,3 +1,5 @@
+Für die Experteninterviews wurden verschiedene Personen, die als Experten ausgewählt wurden, per Mail oder über LinkedIn/ Xing kontaktiert. Folgend werden die grundlegenden Nachrichten für das jeweilige Kontaktmedium aufgelistet.
+
 ## Mail
 
 ### Version 1
