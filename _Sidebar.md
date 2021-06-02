@@ -1,8 +1,8 @@
 ## Design Sprint
 
 ### Tag 1
-[Mögliche Experten](Mögliche-Experten)  
-[Anschreiben Experteninterviews](Anschreiben-Experteninterviews)
+[Auflistung von Experten](Mögliche-Experten)  
+[Anschreiben für Experteninterviews](Anschreiben-Experteninterviews)
 
 ### Tag 2
 
