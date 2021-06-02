@@ -28,17 +28,17 @@ yx
 
 ## Shorttext
 
-Guten Tag Herr/Frau xy,
+Hallo,
 
-wir, eine Gruppe von drei Studierenden, beschäftigen uns mit dem Thema "Food Waste in Privathaushalten" und führen zu diesem Zweck Experteninterviews durch.
+ich betreue eine Gruppe von Studierenden zum dem Thema "Food Waste in Privathaushalten", die zu diesem Zweck Experteninterviews (max. 45 Minuten) durchführen.
 
 Daher würden uns sehr freuen Sie als Experte am 07.06 um 18:00 remote befragen zu dürfen.
 
 Beste Grüße
-xy
+Jan
 
 ## Beitrag für Social Media
 
 Hallo zusammen,
 
-ich betreue drei Studierende an der TH Köln in einer Projektarbeit zu "Food Waste in Privathaushalten". Wir suchen xy, die im Thema "Food Waste" aktiv sind und innerhalb der nächsten 7 Tagen Zeit für ein remote Interview haben.
+ich betreue drei Studierende an der TH Köln in einer Projektarbeit zu "Food Waste in Privathaushalten". Wir suchen Experten, die im Thema "Food Waste" aktiv sind und innerhalb der nächsten 7 Tagen Zeit für ein remote Interview (max. 45 Minuten) haben.
