@@ -45,8 +45,7 @@
 
 ### Meilenstein 3
 
-#### Erfordernisse
-[Erfordernisse](Erfordernisse) 
+#### [Erfordernisse](Erfordernisse) 
 
 #### Anforderungen
 
