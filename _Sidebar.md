@@ -40,8 +40,7 @@
 #### Zielhierarchie
 [Ziele](Ziele)  
 
-#### Vision
-[Vision](Vision)  
+#### [Vision](Vision)  
 
 ### Meilenstein 3
 
