@@ -40,7 +40,8 @@
 #### Zielhierarchie
 [Ziele](Ziele)  
 
-#### [Vision](Vision)  
+#### Vision
+[Vision und SWOT-Analyse](Vision)  
 
 ### Meilenstein 3
 
