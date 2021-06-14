@@ -1,2 +1,2 @@
 * Information über Rezepte, Obst/Gemüse der Saison
-* Verbesserungspotenziale nach Eintragen des Einkaufs
+* Verbesserungspotenziale durch Eintragen von Einkaufsliste und geplanten Mahlzeiten
