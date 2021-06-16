@@ -1,5 +1,7 @@
 ## Design Sprint
 
+[Link zum Miroboard](https://miro.com/app/board/o9J_lAe4gIE=/)
+
 ### Tag 1
 [Auflistung von Experten](Mögliche-Experten)  
 [Anschreiben für Experteninterviews](Anschreiben-Experteninterviews)
