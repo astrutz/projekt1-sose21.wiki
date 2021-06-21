@@ -1,4 +1,4 @@
-Im Folgenden werden die Anforderungen an das System anhand von Anforderungskategorien aufgelistet. In Klammern ist dabei die Priorisierung von 1 bis 4 versehen, wobei Anforderungen mit 1 und 2 höher ("muss"), sowie 3 und 4 ("soll") niedriger priorisiert sind..
+Im Folgenden werden die Anforderungen an das System anhand von Anforderungskategorien aufgelistet. In Klammern ist dabei die Priorisierung von 1 bis 4 versehen, wobei Anforderungen mit 1 und 2 höher ("muss"), sowie 3 und 4 ("soll") niedriger priorisiert sind.
 
 ### Information über Rezepte, Obst/Gemüse der Saison, Ganztierverwertung, solidarische Landwirtschaft, "Oma's Küchenwissen"
 
