@@ -31,7 +31,6 @@
 * Das System muss Informationen über bereits verschwendete Lebensmittel intuitiv verstehbar darstellen.
 * Das System sollte Nutzer auf potentielle Verschwendung hinweisen.
 * Das System sollte vergangene Informationen bezüglich bereits verschwendeter Lebensmittel darstellen können.
-* Das System sollte dem Nutzer erlauben, seine Informationen bezüglich bereits verschwendeter Lebensmittel mit denen anderer Nutzer zu vergleichen.
 * Das System sollte Informationen-, bzw. Datenformate bezüglich Verschwendung vorgeben.
 * Das System sollte das Eintragen von Verschwendungsinformationen in so wenigen Schritten wie nur möglich erlauben.
 
