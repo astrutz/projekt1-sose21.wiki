@@ -12,6 +12,17 @@
 * Das System muss die Quelle von Informationen angeben.
 
 ### Verbesserungspotenziale durch Eintragen von Einkaufsliste und geplanten Mahlzeiten
+* Das System muss dem Nutzer die Möglichkeit bieten den eigenen Einkauf zu planen.
+* Das System muss dem Nutzer die Möglichkeit bieten eigene Einkaufslisten anzulegen.
+* Das System muss dem Nutzer ermöglichen angelegte Einkaufslisten zu editieren oder zu löschen.
+* Das System sollte dem Nutzer die Möglichkeit bieten Einkaufslisten zu merken.
+* Das System sollte dem Nutzer die Möglichkeit bieten Essenspläne zu erstellen.
+* Das System sollte dem Nutzer die Möglichkeit bieten Einzelmahlzeiten anzulegen.
+* Das System sollte dem Nutzer die Möglichkeit geben Essenspläne und Einzelmahlzeiten zu editieren oder zu löschen.
+* Das System sollte in der Lage sein auf Basis eines beschriebenen Essensplan eine Einkaufsliste zu generieren.
+* Das System sollte dem Nutzer die Möglichkeit bieten eine generierte Einkaufsliste zu editieren.
+* Das System sollte in der Lage sein auf Basis einer Einkaufsliste und eines Essensplans dem Nutzer Optimierungsmöglichkeiten in Bezug auf Food Waste vorzuschlagen.
+
 ### Eintragen von eigener Verschwendung (auf Basis der Einkaufsliste)
 
 * Das System muss dem Nutzer die Möglichkeit geben, die eigene Verschwendung einzutragen.
