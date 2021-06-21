@@ -5,7 +5,7 @@
 * Das System sollte dem Nutzer die Möglichkeit geben, eine System-eigene, einzigartige Identität zu erstellen.
 * Das System muss dem Nutzer die Möglichkeit geben, seine einzigartige System-Identität zu verifizieren.
 * Das System wird dem Nutzer die Möglichkeit geben neue Informationen beizutragen.
-* Das System sollte dem Nutzer die Möglichkeit geben, gut Informationen zu markieren.
+* Das System sollte dem Nutzer die Möglichkeit geben, hilfreiche Informationen zu markieren.
 * Das System sollte auf weiterführende Informationen hinzuweisen.
 * Das System muss Informationen verständlich darstellen können.
 * Das System muss Akteuren, die in der Information erwähnt werden, die Möglichkeit geben, Informationen zu korrigieren oder entfernen.
