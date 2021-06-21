@@ -1,6 +1,26 @@
-### Information über Rezepte, Obst/Gemüse der Saison, Ganztiervertung, solidarische Landwirtschaft, "Oma's Küchenwissen" (Svend)
+### Information über Rezepte, Obst/Gemüse der Saison, Ganztiervertung, solidarische Landwirtschaft, "Oma's Küchenwissen"
+
+* Das System muss dem Nutzer die Möglichkeit bieten, sich über nützliche Informationen bezüglich Food-Waste zu informieren.
+* Das System muss dem Nutzer die Möglichkeit bieten, falsche Informationen an einen System-Administrator zu melden.
+* Das System sollte dem Nutzer die Möglichkeit geben, eine System-eigene, einzigartige Identität zu erstellen.
+* Das System muss dem Nutzer die Möglichkeit geben, seine einzigartige System-Identität zu verifizieren.
+* Das System wird dem Nutzer die Möglichkeit geben neue Informationen beizutragen.
+* Das System sollte dem Nutzer die Möglichkeit geben, gut Informationen zu markieren.
+* Das System sollte auf weiterführende Informationen hinzuweisen.
+* Das System muss Informationen verständlich darstellen können.
+* Das System muss Akteuren, die in der Information erwähnt werden, die Möglichkeit geben, Informationen zu korrigieren oder entfernen.
+* Das System muss die Quelle von Informationen angeben.
+
 ### Verbesserungspotenziale durch Eintragen von Einkaufsliste und geplanten Mahlzeiten
 ### Eintragen von eigener Verschwendung (auf Basis der Einkaufsliste)
+
+* Das System muss dem Nutzer die Möglichkeit geben, die eigene Verschwendung einzutragen.
+* Das System muss Informationen über bereits verschwendete Lebensmittel intuitiv verstehbar darstellen.
+* Das System sollte Nutzer auf potentielle Verschwendung hinweisen.
+* Das System sollte vergangene Informationen bezüglich bereits verschwendeter Lebensmittel darstellen können.
+* Das System sollte dem Nutzer erlauben, seine Informationen bezüglich bereits verschwendeter Lebensmittel mit denen anderer Nutzer zu vergleichen.
+* Das System sollte Informationen-, bzw. Datenformate bezüglich Verschwendung vorgeben.
+* Das System sollte das Eintragen von Verschwendungsinformationen in so wenigen Schritten wie nur möglich erlauben.
 
 
 ### Visualisierung von "geretteten" Lebensmitteln, in Bezug auf eigenes Dorf o.ä.
