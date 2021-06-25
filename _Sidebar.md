@@ -59,6 +59,8 @@
 
 #### Conceptual Design
 [Use Cases](Use-Cases)
+[Content Model](Content-Model)
+[Navigation Model](Navigation-Model)
 
 #### Interaktionen
 #### Visualisierungen
