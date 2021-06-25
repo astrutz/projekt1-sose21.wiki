@@ -1,0 +1,1 @@
+Das Navigation Model beschreibt die einzelnen Bestandteile der Nutzeroberfläche und ihre Navigierbarkeit anhand von Pfeilen. Dieses Modell ist bewusst un-technisch.  
