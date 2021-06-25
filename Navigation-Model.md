@@ -1,1 +1,3 @@
-Das Navigation Model beschreibt die einzelnen Bestandteile der Nutzeroberfläche und ihre Navigierbarkeit anhand von Pfeilen. Dieses Modell ist bewusst un-technisch.  
+Das Navigation Model beschreibt die einzelnen Bestandteile der Nutzeroberfläche und ihre Navigierbarkeit anhand von Pfeilen. Dabei unterscheidet es sich von Sequenzmodellen, wie einem UML-Ablaufdiagramm, dadurch, dass die Formulierung bewusst un-technisch ist und keinerlei Einfluss auf die Technologieentscheidung und Implementation hat.
+
+![](https://github.com/astrutz/projekt1-sose21/blob/master/docs/Navigation%20Model.png)
