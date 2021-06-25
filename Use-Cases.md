@@ -47,11 +47,11 @@ Im Folgenden werden Use Cases definiert, die den Interaktionsfluss des Nutzers m
 15. Bot generiert eine Einkaufsliste, basierend auf den Mahlzeiten und Gerichten.
 
 ### Erweiterungen:
-7a. Moderator entfernt Vorschläge, die Regeln brechen oder nicht erwünscht sind.
-10a. Falls die Herausforderung angenommen wird, gibt der Moderator nötige Eingaben, wie z.B. vorhandene Lebensmittel im Kühlschrank ein.
+7a. Moderator entfernt Vorschläge, die Regeln brechen oder nicht erwünscht sind.  
+10a. Falls die Herausforderung angenommen wird, gibt der Moderator nötige Eingaben, wie z.B. vorhandene Lebensmittel im Kühlschrank ein.  
 15a. Moderator exportiert die Einkaufsliste oder teilt sie mit weiteren Personen.
 
 ### Variationen:
 2'. Moderator wählt "Mahlzeiten und Einkaufspläne" über ein Menü aus.  
-6'. Nutzer hat keine Vorlieben und wählt aus, dass es ihm egal sei.
+6'. Nutzer hat keine Vorlieben und wählt aus, dass es ihm egal sei.  
 6''. Nutzer hat keine konkreten Vorlieben, bevorzugt aber eine bestimmte Art von Mahlzeit, wie z.B. "etwas warmes", "etwas ohne Fleisch", "etwas deftiges", "ohne Gluten" etc.  
