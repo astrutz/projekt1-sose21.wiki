@@ -1,4 +1,4 @@
-Im Folgenden werden Use Cases definiert, die den Interaktionsfluss des Nutzers mit dem System beschreiben.
+Im Folgenden werden Use Cases definiert, die den Interaktionsfluss der Nutzer mit dem System beschreiben.
 
 ## Use Case 1: Informationen zu Lebensmittelverschwendung einholen
 **Akteur(e)**: Beliebiger Nutzer  
