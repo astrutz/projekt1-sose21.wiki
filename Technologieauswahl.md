@@ -3,5 +3,3 @@ Aus dem Anwendungsszenario der Anwendung ergibt sich, dass sie als mobile Anwend
 ## Verglichene Technologien
 * Kotlin für Android
 * Flutter
-
-## Flutter
