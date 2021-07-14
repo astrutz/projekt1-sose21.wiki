@@ -1,6 +1,6 @@
 Aus dem Anwendungsszenario der Anwendung ergibt sich, dass sie als mobile Anwendung umgesetzt werden muss. Daher wurden die Wireframes für mobile Endgeräte umgesetzt. Im Folgenden werden verfügbare Technologien zur Umsetzung der PoCs auf Smartphones aufgelistet und verglichen. Daraufhin wird eine Technologie ausgewählt, in welcher die PoCs und auch die spätere Anwendung umgesetzt werden sollen. Zur Auswahl einer Technologie werden [Architectural Decision Records](https://adr.github.io/), kurz ADRs verwendet, die dazu dienen verschiedene Lösungen anhand ihrer Vorteile für ein Projekt gegeneinander abzuwägen, um so eine Entscheidung treffen zu können. Als Vorlage wird das [Markdown Architectural Decision Records](https://github.com/adr/madr) (MADR) verwendet und auf Deutsch übersetzt.  
 
-Durch die in [Systemarchitektur](Systemarchitektur) vorgestellte Struktur sind Frontend und Backend getrennt. Daher werden für das Frontend und das Backend zwei unabhängige ADRs erstellt
+Durch die in [Systemarchitektur](Systemarchitektur) vorgestellte Struktur sind Frontend und Backend getrennt. Daher werden für das Frontend und das Backend zwei unabhängige ADRs erstellt.
 
 ## Nutzung von Flutter als Frontend-Technologie
 
@@ -8,35 +8,39 @@ Durch die in [Systemarchitektur](Systemarchitektur) vorgestellte Struktur sind F
 * Entscheider: Svend Becker, Alexander Strutz, Miriam Wiedmann
 * Datum: 14.07.2021
 
-### Entscheidungsfaktoren
-
-* [driver 1, e.g., a force, facing concern, …]
-* [driver 2, e.g., a force, facing concern, …]
-* … <!-- numbers of drivers can vary -->
-
 ### Mögliche Optionen
 
+* Flutter
 * Kotlin
 * Swift
 * JavaScript
 * React Native
-* Flutter
 
 ### Entscheidung
 
 Gewählte Option: Flutter
 
-#### Positive Consequences <!-- optional -->
+#### Positive Konsequenzen
 
-* [e.g., improvement of quality attribute satisfaction, follow-up decisions required, …]
-* …
+* Eine Codebasis kann für verschiedene Betriebssysteme (Android, iOS) wiederverwertet werden
+* Der Code kann auch als Web-Client verwendet werden
+* Durch "Hot Reload" wird die Entwicklungszeit verlängert
+* Testframeworks sind verfügbar
 
-#### Negative Consequences <!-- optional -->
+#### Negative Konsequenzen
 
-* [e.g., compromising quality attribute, follow-up decisions required, …]
-* …
+* Nicht alle Teammitglieder sind damit vertraut
 
 ### Vor- und Nachteile der Optionen
+
+#### Flutter
+
+[example | description | pointer to more information | …] <!-- optional -->
+
+* Good, because [argument a]
+* Good, because [argument b]
+* Bad, because [argument c]
+* … <!-- numbers of pros and cons can vary -->
 
 #### Kotlin
 
@@ -74,22 +78,16 @@ Gewählte Option: Flutter
 * Bad, because [argument c]
 * … <!-- numbers of pros and cons can vary -->
 
-#### Flutter
-
-[example | description | pointer to more information | …] <!-- optional -->
-
-* Good, because [argument a]
-* Good, because [argument b]
-* Bad, because [argument c]
-* … <!-- numbers of pros and cons can vary -->
 
 ### Links
 
-* [Link type] [Link to ADR] <!-- example: Refined by [ADR-0005](0005-example.md) -->
-* … <!-- numbers of links can vary -->
+* [Flutter](https://flutter.dev)
+* [Kotlin](https://kotlinlang.org/)
+* [Swift](https://www.apple.com/de/swift/)
+* [JavaScript](https://developer.mozilla.org/de/docs/Web/JavaScript)
+* [React Native](https://reactnative.dev/)
 
 
-***
 
 
 ## Nutzung von Node.js als Backend-Technologie
@@ -111,15 +109,14 @@ Gewählte Option: Node.js
 
 #### Positive Konsequenzen
 
-* practicing frameworks that are relevant for other projects
-* no explicit training because the technologies are common
-* prototype is written in Node.js
-* testing frameworks avaiable
+* Einüben von Frameworks, die für andere Projekte relevant sind
+* Keine explizite Schulung, da die Technologien gängig sind
+* Testframeworks verfügbar 
 
 #### Negative Konsequenzen
 
-* common technologies are reused instead of trying new technologies
-* not all team members are familiar with it
+* Gängige Technologien werden wiederverwendet, anstatt neue Technologien auszuprobieren
+* Nicht alle Teammitglieder sind damit vertraut
 
 ### Vor- und Nachteile der Optionen
 
