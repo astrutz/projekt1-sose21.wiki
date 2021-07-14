@@ -72,12 +72,12 @@ JavaScript ist eine Programmiersprache zur Entwicklung von Web-Frontends im Brow
 
 #### React Native
 
-[example | description | pointer to more information | …] <!-- optional -->
+React Native ist eine auf React.js basierende Web-Programmiersprache, die zur Entwicklung von nativen Anwendungen verwendet werden kann.
 
-* Good, because [argument a]
-* Good, because [argument b]
-* Bad, because [argument c]
-* … <!-- numbers of pros and cons can vary -->
+* Gut, weil verschiedene mobile Plattformen addressiert werden können
+* Schlecht, weil keine Design-Frameworks vorhanden sind
+* Schlecht, weil sie nicht Open-Source ist, sondern von Facebook betreut wird
+* Schlecht, weil sie langsamer als Flutter (als vergleichsbare cross-plattform Sprache) ist
 
 
 ### Links
