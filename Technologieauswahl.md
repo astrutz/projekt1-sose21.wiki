@@ -109,14 +109,14 @@ Gewählte Option: Flutter
 
 Gewählte Option: Node.js
 
-#### Positive Consequences
+#### Positive Konsequenzen
 
 * practicing frameworks that are relevant for other projects
 * no explicit training because the technologies are common
 * prototype is written in Node.js
 * testing frameworks avaiable
 
-#### Negative Consequences
+#### Negative Konsequenzen
 
 * common technologies are reused instead of trying new technologies
 * not all team members are familiar with it
@@ -125,40 +125,38 @@ Gewählte Option: Node.js
 
 #### Node.js
 
-Node.js is a server-side JavaScript web framework for creating HTTP servers and REST APIs.
+Node.js ist ein Server-seitiges JavaScript Web Framework zur Erstellung von HTTP Servern und REST APIs.
 
-* Good, because it has an own package manager
-* Good, because it's extendable
-* Good, because it minimizes boilerplate
-* Good, because it's based on JavaScript such as the frontend
-* Good, because it can be used in serverless enviroments
-* Bad, because it creates large project files (node_modules)
+* Gut, weil es einen eigenen Package Manager gibt
+* Gut, weil die erweiterbar ist
+* Gut, weil es wenig "Boilerplate-Code" gibt
+* Gut, weil sie einfach gehostet oder in der Cloud genutzt werden kann
+* Schlecht, weil sie große Projektdateien erzeugt
 
 #### C#
 
-C# is an object oriented language, which provides HTTP Server in combination with the ASP.NET Core web framework.
+C# ist eine objektorientierte Sprache, die HTTP Server in Kombination mit dem ASP.NET Core-Webframework bereitstellt.
 
-* Good, because it's a stable language
-* Bad, because it generates overhead
-* Bad, because it's type-specific
-* Bad, because it's unknown to the team
+* Gut, weil sie eine stabile Sprache ist
+* Schlecht, weil sie Overhead erzeugt
+* Schlecht, weil sie typspezifisch ist
+* Schlecht, weil sie dem Team unbekannt ist
 
 #### PHP
 
-PHP is a server-side language to set up HTTP web servers.
+PHP ist eine serverseitige Sprache zum Einrichten von HTTP-Webservern.
 
-* Good, because the documentation is thorough and complete
-* Good, because it's a stable language
-* Good, because it can be used in serverless enviroments
-* Bad, because it has a lot of boilerplate
+* Gut, denn die Dokumentation ist gründlich und vollständig
+* Gut, weil sie eine stabile Sprache ist
+* Gut, weil sie einfach gehostet oder in der Cloud genutzt werden kann
+* Schlecht, weil es viel "Boilerplate-Code" gibt
 
 #### Kotlin (Ktor)
 
-Ktor is a framework built by JetBrains for creating Web applications in Kotlin, making use of coroutines for high scalability and offering an idiomatic API.
+Ktor ist ein von JetBrains entwickeltes Framework zum Erstellen von Webanwendungen in Kotlin, das Co-Routinen für eine hohe Skalierbarkeit verwendet und eine idiomatische API bietet.
 
-* Good, because it provides syntactic sugar
-* Bad, because it's type-specific
-* Bad, because it offers only a small package manager
+* Schlecht, weil sie typspezifisch ist
+* Schlecht, weil es nur einen kleinen Paketmanager bietet 
 
 
 ### Links
