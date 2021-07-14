@@ -35,39 +35,40 @@ Gewählte Option: Flutter
 
 #### Flutter
 
-[example | description | pointer to more information | …] <!-- optional -->
+Flutter ist ein UI-Framework für die Programmiersprache Dart. Flutter ermöglicht es mit einer Codebasis Anwendungen für verschiedene Plattformen wie Android, iOS, Windows, Linux und den Browser zu erstellen.
 
-* Good, because [argument a]
-* Good, because [argument b]
-* Bad, because [argument c]
-* … <!-- numbers of pros and cons can vary -->
+* Gut, weil verschiedene mobile Plattformen addressiert werden können
+* Gut, weil die Design Frameworks Material Design (Android) und Cupertino (iOS) integriert sind
+* Gut, weil für iOS entwickelt werden kann, ohne dass ein Apple-Gerät notwendig ist
+* Gut, weil verschiedene Entwicklungshilfen, wie Hot Reload, verfügbar sind
+* Schlecht, weil die verfügbaren Module noch begrenzt sind
 
 #### Kotlin
 
-[example | description | pointer to more information | …] <!-- optional -->
+Kotlin ist eine plattformübergreifende objektorientierte Sprache, die auf Java basiert und auf die Entwicklung von Android spezifiziert ist.
 
-* Good, because [argument a]
-* Good, because [argument b]
-* Bad, because [argument c]
-* … <!-- numbers of pros and cons can vary -->
+* Gut, weil sie gut dokumentiert ist
+* Gut, weil sie für Android einen umfangreichen Support bietet
+* Schlecht, weil sie nur für Android nutzbar ist
+* Schlecht, weil sie große Ressourcen auf der Entwicklungsmaschine benötigt
 
 #### Swift
 
-[example | description | pointer to more information | …] <!-- optional -->
+Swift ist eine von Apple entwickelte Sprache, die ausschließlich für die Entwicklung von iOS-Geräten verwendet werden kann
 
-* Good, because [argument a]
-* Good, because [argument b]
-* Bad, because [argument c]
-* … <!-- numbers of pros and cons can vary -->
+* Gut, weil sie Open-Source ist
+* Schlecht, weil sie ein iOS-Gerät zur Entwicklung benötigt
+* Schlecht, weil sie nur für iOS nutzbar ist
+* Schlecht, weil sie die Entwicklungsumgebung vorgibt
 
 #### JavaScript
 
-[example | description | pointer to more information | …] <!-- optional -->
+JavaScript ist eine Programmiersprache zur Entwicklung von Web-Frontends im Browser.
 
-* Good, because [argument a]
-* Good, because [argument b]
-* Bad, because [argument c]
-* … <!-- numbers of pros and cons can vary -->
+* Gut, weil sie einfache Unterstützung für HTTP-Requests bietet
+* Schlecht, weil sie langsamer ist
+* Schlecht, weil sie nur im Browser ausgeführt werden kann
+* Schlecht, weil sie nicht Offline nutzbar ist
 
 #### React Native
 
