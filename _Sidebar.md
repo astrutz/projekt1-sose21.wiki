@@ -74,9 +74,9 @@
 
 #### Implementation PoCs
 
-[Spezifikation der PoCs](Spezifikation-der-PoCs) 
-[Projektstruktur](Projektstruktur) 
-[Implementierte PoCs](Implementierte-PoCs) 
+[Spezifikation der PoCs](Spezifikation-der-PoCs)  
+[Projektstruktur](Projektstruktur)   
+[Implementierte PoCs](Implementierte-PoCs)   
 
 ### Meilenstein 6
 
