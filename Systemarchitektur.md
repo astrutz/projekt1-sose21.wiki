@@ -6,5 +6,7 @@ Die im [Content Model](Content-Model) aufgelisteten Entitäten bleiben bestehen.
 ## Datenmodell
 Das Datenmodell ergänzt das Content Model um die neu beschriebenen Inhalte, samt ihrer Datentypen, Variablennamen und Relationen zueinander. Formell wird dabei die Form eines UML-Klassendiagramms verwendet, da Flutter im Frontend eine objektorientierte Architektur unterstützt. Die Klassennamen und Variablennamen werden auf Englisch übersetzt, da dies auch in der Implementation der Fall sein wird.
 
+![](https://github.com/astrutz/projekt1-sose21/blob/master/docs/Datenmodell.png)
+
 ## Komponentendiagramm
 Anders als das Datenmodell legt das Komponentendiagramm den Fokus auf die Bestandteile des Systems, sowie die technischen Schnittstellen und Kommunikationen. 
