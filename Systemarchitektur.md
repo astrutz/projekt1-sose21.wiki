@@ -7,3 +7,4 @@ Die im [Content Model](Content-Model) aufgelisteten Entitäten bleiben bestehen.
 Das Datenmodell ergänzt das Content Model um die neu beschriebenen Inhalte, samt ihrer Datentypen, Variablennamen und Relationen zueinander.
 
 ## Komponentendiagramm
+Anders als das Datenmodell legt das Komponentendiagramm den Fokus auf die Bestandteile des Systems, sowie die technischen Schnittstellen und Kommunikationen. 
