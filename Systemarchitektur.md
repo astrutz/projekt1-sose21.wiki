@@ -10,3 +10,5 @@ Das Datenmodell ergänzt das Content Model um die neu beschriebenen Inhalte, sam
 
 ## Komponentendiagramm
 Anders als das Datenmodell legt das Komponentendiagramm den Fokus auf die Bestandteile des Systems, sowie die technischen Schnittstellen und Kommunikationen. 
+
+![](https://github.com/astrutz/projekt1-sose21/blob/master/docs/Systemarchitektur.png)
