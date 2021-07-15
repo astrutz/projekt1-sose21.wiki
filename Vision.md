@@ -43,7 +43,7 @@ Wenn diese Probleme allerdings überwunden wären, so könnten Hilfswerke gesün
 
 
 ### Aktivisten
-<img align= "left" src="https://github.com/astrutz/projekt1-sose21/blob/master/docs/vision_SWOT_Analysis/Aktivist.png" width="35%" />
+<img align= "left" src="https://github.com/astrutz/projekt1-sose21/blob/master/docs/vision_SWOT_Analysis/vision_SWOT_Aktivist.png" width="35%" />
 
 Aktivisten sind Personen oder Gruppen, die ein sehr starkes Interesse am Thema Food Waste haben und die Vision vermutlich schon leben. Dadurch können sie starke Hilfeleistungen und Tipps geben, sodass auch andere diese Vision leben können. Anders als Personen, die gerade erst anfangen keine Lebensmittel mehr zu verschwenden, sind sie kaum umzustimmen und wenig beeinflussbar (z.B. durch Werbung).
 
