@@ -4,7 +4,7 @@ Durch die in [Systemarchitektur](Systemarchitektur) vorgestellte Struktur sind F
 
 ## Nutzung von Flutter als Frontend-Technologie
 
-* Status: vorgeschlagen
+* Status: akzeptiert
 * Entscheider: Svend Becker, Alexander Strutz, Miriam Wiedmann
 * Datum: 14.07.2021
 
@@ -93,7 +93,7 @@ React Native ist eine auf React.js basierende Web-Programmiersprache, die zur En
 
 ## Nutzung von Node.js als Backend-Technologie
 
-* Status: vorgeschlagen
+* Status: akzeptiert
 * Entscheider: Svend Becker, Alexander Strutz, Miriam Wiedmann
 * Datum: 14.07.2021
 
