@@ -23,4 +23,4 @@ Im Folgenden werden die Kernelemente relativ zueinander priorisiert. Die Prioris
 
 ## Definition der PoC
 
-Die Kernelemente "Inventarisierung des Kühlschranks" und "Anzeige von Informationen zu Lebensmittelverschwendung" lassen sich technisch durch die einfache Darstellung von Inhalten umsetzen und benötigen daher keinen Proof of Concept.
+Die Kernelemente "Inventarisierung des Kühlschranks" und "Anzeige von Informationen zu Lebensmittelverschwendung" lassen sich technisch durch die einfache Darstellung von Inhalten umsetzen und benötigen daher keinen Proof of Concept. Die "Generierung einer Einkaufliste anhand der Essensplanung" kann umgesetzt werden, indem die in der Essensplanung enthaltenen Lebensmittel aufgelistet werden. Da auch diese Funktionalität technisch trivial umsetzbar ist, wird sie als PoC vernachlässigt. Die drei restlichen Funktionalitäten werden als PoC eingeplant, wobei die Umsetzung von der personellen Kapazität und der Komplexität abhängt. Daher werden vorrangig die ersten beiden PoC umgesetzt, der dritte PoC wird optional umgesetzt, je nach zeitlicher Situation.
