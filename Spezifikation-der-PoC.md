@@ -31,4 +31,8 @@ Die Chatfunktion soll so bereitgestellt werden, dass verschiedene Endgeräte mit
 
 ### PoC 2: Bot, um automatische Vorschläge für die Essensplanung zu erhalten
 
+Aufbauend auf PoC 1 soll es jedem Teilnehmer des Chats möglich sein den Bot zu aktivieren. In der späteren Version wird diese Berechtigung auf bestimmte Teilnehmer eingeschränkt. Der Bot fragt nach Gerichten, die am nächsten Tag gekocht werden sollen. Daraufhin können Vorschläge gegeben und abgestimmt werden, wie in PoC 1 implementiert. Jeder Teilnehmer kann die Abstimmungsphase beenden. Daraufhin ermittelt der Bot einen Essensplan. Auch hier wird keine Rezept API verwendet, sondern eine feste Anzahl von Gerichten implementiert.
+
 ### PoC 3: Vorschläge von Challenges durch den Bot anhand der Essensvorlieben
+
+*Optionale Umsetzung.* PoC 2 soll so erweitert werden, dass der Bot vor Bereitstellung des Essensplans den Teilnehmern eine passende Challenge anbietet. Diese Challenge kann angenommen oder abgelehnt werden per Abstimmung und hat Einfluss auf den Essensplan.
