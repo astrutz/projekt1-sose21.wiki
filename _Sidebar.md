@@ -72,11 +72,11 @@
 [Technologieauswahl](Technologieauswahl)  
 [Systemarchitektur](Systemarchitektur) 
 
-#### Implementation PoCs
+#### Implementation PoC
 
-[Spezifikation der PoCs](Spezifikation-der-PoCs)  
+[Spezifikation der PoC](Spezifikation-der-PoC)  
 [Projektstruktur](Projektstruktur)   
-[Implementierte PoCs](Implementierte-PoCs)   
+[Implementierte PoC](Implementierte-PoC)   
 
 ### Meilenstein 6
 
