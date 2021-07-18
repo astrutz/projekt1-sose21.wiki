@@ -14,6 +14,13 @@ Nachfolgend werden die Kernelemente der Anwendung ohne eine Sortierung aufgelist
 ## Priorisierung der Kernelemente
 Im Folgenden werden die Kernelemente relativ zueinander priorisiert. Die Priorisierung der Kernelemente erfolgt anhand ihrer Relevanz für das strategische Ziel "Reduzierung der privaten Lebensmittelverschwendung".
 
+1. Chat, um innerhalb eines Haushalts die nächsten Mahlzeiten zu planen
+1. Bot, um automatische Vorschläge für die Essensplanung zu erhalten
+1. Inventarisierung des Kühlschranks
+1. Anzeige von Informationen zu Lebensmittelverschwendung
+1. Generierung einer Einkaufliste anhand der Essensplanung
+1. Vorschläge von Challenges durch den Bot anhand der Essensvorlieben
+
 ## Definition der PoC
 
 Die Kernelemente "Inventarisierung des Kühlschranks" und "Anzeige von Informationen zu Lebensmittelverschwendung" lassen sich technisch durch die einfache Darstellung von Inhalten umsetzen und benötigen daher keinen Proof of Concept.
