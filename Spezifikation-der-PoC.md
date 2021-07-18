@@ -27,6 +27,8 @@ Die Kernelemente "Inventarisierung des Kühlschranks" und "Anzeige von Informati
 
 ### PoC 1: Chat, um innerhalb eines Haushalts die nächsten Mahlzeiten zu planen
 
+Die Chatfunktion soll so bereitgestellt werden, dass verschiedene Endgeräte miteinander kommunizieren und Nachrichten versenden können. Darüber hinaus soll es möglich sein Gerichte statt Nachrichten senden zu können. Andere Personen können für diese Gerichte abstimmen. Diese Ergebnisse sollen für alle Teilnehmer des Chats sichtbar sein.
+
 ### PoC 2: Bot, um automatische Vorschläge für die Essensplanung zu erhalten
 
 ### PoC 3: Vorschläge von Challenges durch den Bot anhand der Essensvorlieben
