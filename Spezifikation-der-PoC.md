@@ -2,6 +2,16 @@ Im Folgenden werden die im Komponentendiagramm definierten Kernelemente aufgelis
 
 ## Architekturelle Kernelemente
 
+Nachfolgend werden die Kernelemente der Anwendung ohne eine Sortierung aufgelistet:
+
+* Anzeige von Informationen zu Lebensmittelverschwendung
+* Inventarisierung des Kühlschranks
+* Chat, um innerhalb eines Haushalts die nächsten Mahlzeiten zu planen
+* Bot, um automatische Vorschläge für die Essensplanung zu erhalten
+* Generierung einer Einkaufliste anhand der Essensplanung
+
 ## Priorisierung der Kernelemente
 
 ## Definition der PoC
+
+Die Kernelemente "Inventarisierung des Kühlschranks" und "Anzeige von Informationen zu Lebensmittelverschwendung" lassen sich technisch durch die einfache Darstellung von Inhalten umsetzen und benötigen daher keinen Proof of Concept.
