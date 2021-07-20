@@ -99,4 +99,11 @@ Hallo zusammen,
 
 ich betreue drei Studierende an der TH Köln in einer Projektarbeit zu "Food Waste in Privathaushalten". Wir suchen Experten, die im Thema "Food Waste" aktiv sind und innerhalb der nächsten 7 Tagen Zeit für ein remote Interview (max. 45 Minuten) haben.
 
-# Interview-Leitfaden
+# Auswahl der Experten und Interview-Leitfaden
+Aus der Gruppe der kontaktierten Personen meldeten sich zwei Personen zurück und waren für ein Interview bereit. Die betreffenden Experten waren **Frank Waskow** und **Olga Witt**. Dadurch konnten zwei der drei identifizierten Domänen abgedeckt werden. 
+
+Auf einen dritten Experten aus der Gruppe der _Teilhaber von digitalen Lösungen_ wurde verzichtet, da die Befürchtung im Raum stand durch das Interview konzeptionell und/oder technologisch bei der Konzeptionierung des eigenen Systems beeinflusst zu werden.
+
+### Interviewleitfaden Olga Witt
+
+### Interviewleitfaden Frank Waskow
