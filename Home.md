@@ -15,7 +15,7 @@ Die evaluierten Designideen wurden in Meilenstein fünf zum Teil in Form von Pro
 
 Der letzte Meilenstein beschäftigte sich mit dem organisatorischen Abschluss des Projektes, also einem Rückblick auf das Projekt und auf die Elemente, die eventuell mit Hilfe einer kritischen Untersuchung in Folgeprojekten noch verbessert werden könnten.
 
-##Design Sprint
+## Design Sprint
 Begleitend zum Projekt I wurde ein Design Sprint durchgeführt, um ausgehend von der Vision des Projekts einen ersten fertigen Design-Prototypen zu erarbeiten und diesen abschließend zu evaluieren. Der daraus resultierende Prozess ist ebenfalls in diesem Repository dokumentiert. Die dafür erarbeiteten Artefakte sind ausführlich im dazugehörigen Miro-Board zu finden.
 
 [Link zum Miroboard](https://miro.com/app/board/o9J_lAe4gIE=/)
