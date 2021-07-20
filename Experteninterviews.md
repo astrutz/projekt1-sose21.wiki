@@ -56,6 +56,7 @@ Daher würden wir uns über eine baldige Rückmeldung Ihrerseits freuen.
 Mit freundlichen Grüßen
 xy
 
+***
 
 ### Version 2
 
@@ -67,6 +68,8 @@ Bei unseren Recherchen ist uns ihr Produkt aufgefallen und wir hätten großes I
 
 Mit freundlichen Grüßen,
 yx
+
+***
 
 ### Version 3
 Sehr geehrte/r Herr/ Frau xy,
