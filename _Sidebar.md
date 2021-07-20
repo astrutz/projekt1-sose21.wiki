@@ -3,6 +3,7 @@
 [Link zum Miroboard](https://miro.com/app/board/o9J_lAe4gIE=/)
 
 ### Tag 1
+[Long Term Goal](Long Term Goal)
 [Auflistung von Experten](Mögliche-Experten)  
 [Anschreiben für Experteninterviews](Anschreiben-Experteninterviews)
 [Leitfaden für Experteninterviews](Leitfaden-für-Experteninterviews)
