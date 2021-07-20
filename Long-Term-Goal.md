@@ -24,5 +24,3 @@ Miriam
 * Restaurants und große Ketten für Problem sensibilisieren, sodass in Produktion und Verwertung weniger (bis gar kein) Essen mehr verschwendet wird.
 * Mehr Gruppen (Politik, Gesellschaftsgruppen) für Food-Waste sensibilisieren
 * Food-Waste eliminieren, durch Verhaltensveränderung
-
-## Long Term Goal
