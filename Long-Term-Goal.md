@@ -11,7 +11,7 @@ Zur Spezifikation des Long Term Goals für den Design Sprint wurde sich der zu d
 * Bewertung von Verhalten und kontextspezifische Verbesserungsvorschläge der eigenen Verschwendung
 * Behaviour-changing durch Beeinflussung von Nutzern
 
-Miriam
+### Miriam
 * Unterstützung der Verbraucher beim Treffen von Alltagsentscheidungen mit Hinblick auf Abfallreduzierung
 * Information der Gesellschaft zur Problematik Food-Waste
 * Food-Waste der Verbraucher  bestmöglich beschränken
