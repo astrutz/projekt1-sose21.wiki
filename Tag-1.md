@@ -19,4 +19,10 @@ Ein weiterer Einwand tat sich bezüglich der Verwendung von Nahrungsmitteln und 
 
 Während der Erarbeitung der Sprint-Fragen fiel es dem Team schwer sich an diesem Punkt in der Systemkonzeption, an dem noch keine konkrete Idee vorlag, vorzustellen, wie das System in einem halben Jahr oder Jahr aussehen könnte. Daher beschränkte sich das Team darauf Fragen über Dinge zu formulieren, die bei der Konzeption und Entwicklung schiefgehen könnten. Durch diesen Ansatz konnten trotz Anlaufschwierigkeiten eine ausreichende Menge an Sprint-Fragen formuliert werden.
 
-Bei den Experteninterviews war es für das Team schwierig sich nicht durch die große Zahl an Nichtantworten oder Absagen entmutigen zu lassen. Schließlich fand das Team zwei Experten und beschloss sich auf diese zu beschränken, die Interviews allerdings dafür umso besser vorzubereiten.
+Bei den Experteninterviews war es für das Team schwierig sich nicht durch die große Zahl an Nichtantworten oder Absagen entmutigen zu lassen. Schließlich fand das Team zwei Experten und beschloss sich auf diese zu beschränken, die Interviews umfassend vorzubereiten. Aus den Interviews konnten ohne Probleme viele HMW-Fragen abgeleitet werden.
+
+Während der Erstellung der User Story Map hatte das Team zu Beginn Schwierigkeiten dem Umfang einer solchen Map zu begreifen. Das Team versuchte alle in Projekt I identifizierten Stakeholder in die Map zu integrieren und scheiterte daran. Erst durch Input des Modulleiters konnte eine ausführliche und auf den User beschränkte Map erstellt werden.
+
+***
+
+Insgesamt lässt sich sagen, dass das Team Tag 1 des Design Sprints nach Anlaufschwierigkeiten erfolgreich meistern konnten. Die Schwierigkeiten lassen sich vor allem darauf zurückführen, dass nicht alle Mitglieder an allen Terminen für Tag 1 aus terminlichen Gründen durchgehend anwesend waren, sowie auf nur grob ausgearbeitete Ansätze für das zugrunde liegende System in Projekt I.
