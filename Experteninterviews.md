@@ -13,7 +13,7 @@ Als Experten wurden Ansprechpartner aus drei Domänen ausgewählt: Teilhaber von
 ### Ansprechpartner aus Instituten/öffentliche Einrichtungen
 * [Dr. Thomas Schmidt](https://www.thuenen.de/de/ma/personal/wissenschaftliches-personal/dr-thomas-g-schmidt/) | Thünen-Institut | ReFoWas: [Reduce Food Waste](https://www.thuenen.de/de/institutsuebergreifende-projekte/lebensmittelabfaelle-reduzieren-refowas/?no_cache=1) (Projektleiter)  
   ➡ **Svend ruft an/schickt Mail**
-* [Frank Waskow](https://www.katalyse.de/frank-waskow/) | Verbraucherzentrale NRW | Wissenschaftlicher Referent  
+* [Frank Waskow](https://www.katalyse.de/frank-waskow/) | Verbraucherzentrale NRW | Wissenschaftlicher Referent **(Interviewpartner)**  
   ➡ **Alex ruft an/schickt Mail**
 * [Sven Johannsen](https://www.xing.com/profile/Sven_Johannsen2/cv) | SlowFood Deutschland GmbH | Aktivist gegen Food Waste  
   ➡ **Jan kontaktiert per XING**
@@ -35,7 +35,7 @@ Als Experten wurden Ansprechpartner aus drei Domänen ausgewählt: Teilhaber von
   ➡ **Erstmal außen vor**
 * [Tane Jasarevic](https://www.xing.com/profile/Tane_Jasarevic/cv) | Filialleiter | REWE Dortmund SE & Co. KG  
   ➡ **Erstmal außen vor**
-* [Olga Witt](https://zerowastelifestyle.de/uebermich/) | Inhaberin & Gründerin | Unverpackt Laden "Tante Olga" | Verein Zero Waste Köln  
+* [Olga Witt](https://zerowastelifestyle.de/uebermich/) | Inhaberin & Gründerin | Unverpackt Laden "Tante Olga" | Verein Zero Waste Köln **(Interviewpartner)**  
   ➡ **Alex ruft an/schickt Mail**
 
 # Kontaktieren der Experten für Interviews
