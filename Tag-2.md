@@ -1,0 +1,1 @@
+An Tag 2 ging es darum auf Basis der an Tag 1 erarbeiten Artefakte die ersten Sketches zu entwerfen und am Ende des Tages ein Storyboard zu erhalten, welches den Ablauf darstellt, den die User in den User Tests im Prototypen durchlaufen sollen.
