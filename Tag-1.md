@@ -11,4 +11,12 @@ Aus diesem Grund konnte direkt mit der Festlegung eines _Long Term Goals_ sowie 
 * [How Might We - Fragen](https://github.com/astrutz/projekt1-sose21/wiki/How-Might-We-Fragen)
 * [User Journey Map](https://github.com/astrutz/projekt1-sose21/wiki/User-Story-Map)
 
-## Abschluss
+## Reflexion Tag 1
+An Tag 1 erarbeite das Team erfolgreich das Long Term Goal für den Sprint, daraus entspringende Sprint-Fragen, führte Experteninterviews durch, leitete daraus HMW-Fragen ab und mappte diese schließlich auf eine User Story Map.
+
+In Bezug auf das Long Term Goal konnte schnell eine Einigung erzielt werden, da hierfür die Vision aus Projekt I übernommen werden konnte. Allerdings diskutierte das Team vor dieser Festlegung darüber, ob die Vision nicht zu weit gehalten sei, da nach der aktuellen Formulierung nicht nur Privatverbraucher, sondern auch Großverbraucher wie Gastronomie, Landwirtschaft, Lebensmittelhandel und Lebensmittelproduktion als auch Interessensgruppen wie gemeinnütige Vereine oder Politiker mit eingeschlossen waren. Dieser Einwand wurde dadurch adressiert, dass jede einzelne Person die Großverbraucher ist oder für einen Großverbraucher arbeitet im Endeffekt auch ein Privatverbraucher ist und dadurch die Möglichkeit hat das zu entwickelnde System zu verwenden.
+Ein weiterer Einwand tat sich bezüglich der Verwendung von Nahrungsmitteln und jeglicher Beiprodukten der Lebensmittelherstellung auf. Hierzu stand die Frage im Raum, ob das System in der Lage sein könnte diesen Teil des Long Term Goals zu erfüllen. Das Team einigte sich schlussendlich darauf die Formulierung nicht zu ändern, da die Adressierung dieser Frage in einem zeitlimitierten Design Sprint nicht durchgeführt werden könnte, für zukünftige Iterationen des Systems im Rahmen des Projekts II und III allerdings durchführbar wäre.
+
+Während der Erarbeitung der Sprint-Fragen fiel es dem Team schwer sich an diesem Punkt in der Systemkonzeption, an dem noch keine konkrete Idee vorlag, vorzustellen, wie das System in einem halben Jahr oder Jahr aussehen könnte. Daher beschränkte sich das Team darauf Fragen über Dinge zu formulieren, die bei der Konzeption und Entwicklung schiefgehen könnten. Durch diesen Ansatz konnten trotz Anlaufschwierigkeiten eine ausreichende Menge an Sprint-Fragen formuliert werden.
+
+Bei den Experteninterviews war es für das Team schwierig sich nicht durch die große Zahl an Nichtantworten oder Absagen entmutigen zu lassen. Schließlich fand das Team zwei Experten und beschloss sich auf diese zu beschränken, die Interviews allerdings dafür umso besser vorzubereiten.
