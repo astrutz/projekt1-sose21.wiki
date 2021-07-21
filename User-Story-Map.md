@@ -2,5 +2,6 @@ Basierend auf den Experteninterviews wurde eine User Story Map erarbeitet. Darin
 
 Nach der intitalen Erstellung der Map wurden die priorisierten HMW-Fragen herangezogen und auf die User Story Map gemappt. So konnte festgestellt werden, dass vor allem die ersten fünf Schritte der Story Ansatzpunkte für unsere Zielstellung anbieten. Die Kernfunktionalität wurde anschließend um die ersten vier Schritte herum gezogen (gelbe Markierung). Der fünfte Schritt wurde in zukünftigen Betrachtungen nicht mehr beachtet, da das Team die Meinung vertrat, der Verbraucher könnte durch die Darstellung der eigentlichen Kosten von Food-Waste abgeschreckt werden. Im Rahmen der Verhaltensänderung sind negative Einflüsse zwar genauso zielführend wie positive Einflüsse, sind die negativen Einflüsse aber zu stark, so kann der Benutzer von der Verwendung eines Systems abgeschreckt werden.
 
+***
 
 ![](https://github.com/astrutz/projekt1-sose21/blob/master/docs/designsprint_resources/UserStoryMap.png)
