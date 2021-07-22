@@ -2,4 +2,6 @@ Für die Lightning Demos nahm sich das Team Zeit, um nach Ideen und Konzepten zu
 
 Während der Vorstellung waren die anderen Teammitglieder jeweils dazu angehalten Notizen zu den Vorschlägen zu machen, um sie ebenfalls für den nächsten Schritt des Four-Part-Sketchings mit zu berücksichtigen.
 
+***
+
 Die ausführlichen Lightning Demos können dem [Miroboard](https://miro.com/app/board/o9J_lAe4gIE=/) entnommen werden.
