@@ -15,3 +15,6 @@ Um ein finales Konzept für den Prototypen festzulegen, stimmte das Team in eine
 
 > Der Konzept für den Prototypen wird auf Basis der Chatbot-Idee als Kernstück umgesetzt. Wichtig hierbei ist das Vorschlagen von Gerichten von Seiten des Bots, sowie die Möglichkeit der Abstimmung für die Nutzer. Das Konzept wird um Challenges erweitert, die Nutzer persönlich oder zusammen mit anderen Nutzern abschließen könnten. Abgerundet wird das Konzept mit der Möglichkeit des Nutzers seine gekauften und verbrauchten Lebensmittel mit dem System aufzeichnen zu können.
 
+***
+
+Die Fragen und Abstimmung zu den verschiedenen Vorschlägen können dem [Miroboard](https://miro.com/app/board/o9J_lAe4gIE=/) entnommen werden.
