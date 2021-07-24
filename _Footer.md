@@ -1,0 +1,2 @@
+System zur Verringerung von Food Waste - Medieninformatik Master, Technische Hochschule Köln
+erstellt von: Svend Becker ([SvendB1996](https://github.com/SvendB1996)) | Alexander Strutz ([astrutz](https://github.com/astrutz)) | Miriam Wiedmann ([miwiedmann](https://github.com/miwiedmann))
