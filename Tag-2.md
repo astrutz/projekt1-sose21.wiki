@@ -6,7 +6,8 @@ Zu Beginn wurden Lightning Demos durchgeführt, bei denen das Team nach konkrete
 
 * [Lightning Demos](Lightning-Demos)
 * [Four-Part-Sketching](Four-Part-Sketching)
+* [Art Museum und Kritik](Art-Museum-und-Kritik)
 * [Storyboard](Storyboard)
 
 ## Reflexion Tag 2
-
+An Tag 2 erstellte das Team erfolgreich Lightning Demos, um ein erstes Gespür für den späteren Prototypen zu erhalten, durchlief basierend darauf das Four-Part-Sketching, stellte sich gegenseitig die verschiedenen Solution Sketches vor und kritisierte sie, bevor abschließend der User Flow und das Storyboard für den Prototypen und die User Tests umgesetzt wurde.
