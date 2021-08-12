@@ -67,6 +67,7 @@
 [Use Cases](Use-Cases)  
 [Content Model](Content-Model)  
 [Navigation Model](Navigation-Model)
+[Systemcharakter](Systemcharakter)   
 
 #### Interaktionen
 #### Visualisierungen
