@@ -40,7 +40,7 @@ Die negative Verstärkung wurde allerdings in dem getesteten Design nicht berüc
 Auch diese beiden Ziele wurden im getesteten Design nicht umgesetzt. Den Schutz der privaten Daten könnte man allerdings durch eine Meldung und einen Eintrag in den Einstellungen festhalten.
 Das Ziel _Möglichkeiten die Verschwendung von Lebensmitteln zu erfassen_ könnte auch durch eine Anzeige realisiert werden. Gemeinsam mit der Verschwendung und den geretteten Lebensmitteln, könnten sie als Teil der Herausforderungen dargestellt werden.
   
-##Verbesserungen
+## Verbesserungen  
 Im Folgenden werden die einzelnen Verbesserungen in Form von neuen Design-Ideen festgehalten.
   
 
