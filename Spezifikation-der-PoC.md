@@ -27,11 +27,11 @@ Die Kernelemente "Inventarisierung des Kühlschranks" und "Anzeige von Informati
 
 ### PoC 1: Chat, um innerhalb eines Haushalts die nächsten Mahlzeiten zu planen
 
-Die Chatfunktion soll so bereitgestellt werden, dass verschiedene Endgeräte miteinander kommunizieren und Nachrichten versenden können. Darüber hinaus soll es möglich sein Gerichte statt Nachrichten senden zu können. Die vorschlagbaren Gerichte sollen nicht aus einer Rezept API stammen, da dies einen zu hohen Aufwand für einen PoC bedeuten würde. Stattdessen wird eine Auswahl von 10 Rezepten implementiert, aus denen gewählt werden kann. Andere Personen können für diese Gerichte abstimmen. Diese Ergebnisse sollen für alle Teilnehmer des Chats sichtbar sein.
+Die Chatfunktion soll so bereitgestellt werden, dass verschiedene Endgeräte miteinander kommunizieren und Nachrichten versenden können. Darüber hinaus soll es möglich sein Gerichte statt Nachrichten senden zu können. Die vorschlagbaren Gerichte sollen nicht aus einer Rezept API stammen, da dies einen zu hohen Aufwand für einen PoC bedeuten würde. Stattdessen wird eine Auswahl von 10 Rezepten implementiert, aus denen gewählt werden kann. 
 
 ### PoC 2: Bot, um automatische Vorschläge für die Essensplanung zu erhalten
 
-Aufbauend auf PoC 1 soll es jedem Teilnehmer des Chats möglich sein den Bot zu aktivieren. In der späteren Version wird diese Berechtigung auf bestimmte Teilnehmer eingeschränkt. Der Bot fragt nach Gerichten, die am nächsten Tag gekocht werden sollen. Daraufhin können Vorschläge gegeben und abgestimmt werden, wie in PoC 1 implementiert. Jeder Teilnehmer kann die Abstimmungsphase beenden. Daraufhin ermittelt der Bot einen Essensplan. Auch hier wird keine Rezept API verwendet, sondern eine feste Anzahl von Gerichten implementiert.
+Aufbauend auf PoC 1 soll es jedem Teilnehmer des Chats möglich sein den Bot zu aktivieren. In der späteren Version wird diese Berechtigung auf bestimmte Teilnehmer eingeschränkt. Der Bot fragt nach Gerichten, die am nächsten Tag gekocht werden sollen. Daraufhin können Vorschläge gegeben, wie in PoC 1 implementiert. Andere Personen können für diese Gerichte abstimmen. Diese Ergebnisse sollen für alle Teilnehmer des Chats sichtbar sein. Jeder Teilnehmer kann die Abstimmungsphase beenden. Daraufhin ermittelt der Bot einen Essensplan. Auch hier wird keine Rezept API verwendet, sondern eine feste Anzahl von Gerichten implementiert.
 
 ### PoC 3: Vorschläge von Challenges durch den Bot anhand der Essensvorlieben
 
