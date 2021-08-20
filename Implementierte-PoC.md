@@ -1,0 +1,1 @@
+Die in [zuvor spezifizierten PoC](Spezifikation-der-PoC) werden in diesem Abschnitt hinsichtlich ihrer Umsetzung vorgestellt und erläutert. Etwaige Abweichungen von der Definition eines PoC werden ebenfalls erläutert und begründet.
