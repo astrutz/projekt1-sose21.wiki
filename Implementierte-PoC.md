@@ -1,4 +1,4 @@
-Die in [zuvor spezifizierten PoC](Spezifikation-der-PoC) werden in diesem Abschnitt hinsichtlich ihrer Umsetzung vorgestellt und erläutert. Etwaige Abweichungen von der Definition eines PoC werden ebenfalls erläutert und begründet.
+Die in [zuvor spezifizierten PoC](Spezifikation-der-PoC) werden in diesem Abschnitt hinsichtlich ihrer Umsetzung vorgestellt und erläutert. Etwaige Abweichungen von der Definition eines PoC werden ebenfalls erläutert und begründet. Die Anwendung ist sowohl innerhalb des [Releases](https://github.com/astrutz/projekt1-sose21/releases/tag/v0.2) als Android und iOS Anwendung, als auch unter [diesem Link](http://project1-frontend.s3-website.eu-central-1.amazonaws.com/#/) als Web-Anwendung zu finden. Hierbei ist zu erwähnen, dass die Version für Mobilgeräte je nach Berechtigungskonzept und Betriebssystemversion keine Nachrichten empfangen kann. Die Behebung dieses Problems würde allerdings über den Rahmen des Prototyps hinausgehen und wäre eine Aufgabe für ein angeschlossenes Entwicklungsprojekt. Die Web-Anwendung hingegen kann fehlerfrei getestet werden.
 
 ### PoC 1: Chat, um innerhalb eines Haushalts die nächsten Mahlzeiten zu planen
 
