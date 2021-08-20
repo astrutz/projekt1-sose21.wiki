@@ -15,6 +15,19 @@ Eigene Nachrichten werden rechtsbündig angezeigt, Nachrichten von anderen Perso
 
 ### PoC 2: Bot, um automatische Vorschläge für die Essensplanung zu erhalten
 
+Aufgrund der zeitlichen Situation und der Tatsache, dass ein Teammitglied krankheitsbedingt ausfiel, wurde der PoC2 in seiner Funktionsweise gekürzt. So wurde der vorgesehene Bot nicht umgesetzt. Stattdessen wurde das Abstimmungssystem implementiert, welches den Bot simulieren soll. 
+
+![](https://github.com/astrutz/projekt1-sose21/blob/master/docs/Screenshots%20Prototype/screen_4.JPG)
+
+Nutzer haben die Möglichkeit für einen Vorschlag abzustimmen. Dazu wurde jedem Vorschlag der Button "Abstimmen" hinzugefügt.  Wird für ein Gericht abgestimmt, ist dies für alle Teilnehmer des Chats sichtbar. Sobald ein Nutzer für ein Gericht abgestimmt hat, werden alle Abstimmungsbuttons deaktiviert, sodass nicht mehrfach abgestimmt werden kann. 
+
+![](https://github.com/astrutz/projekt1-sose21/blob/master/docs/Screenshots%20Prototype/screen_5.JPG)
+
+Nach Beginn der Abstimmung hat jeder Nutzer die Möglichkeit das Voting zu beenden, indem der Button oben rechts im Header angeklickt wird. Sobald dies geschieht, werden die bisherigen Votes backendseitig ausgewertet und das Ergebnis an alle Chatteilnehmer bekannt gegeben. Im späteren Verlauf wird aus dieser Entscheidung eine Einkaufsliste generiert. Für diesen PoC genügt die Darstellung des Abstimmungsergebnisses, sodass die Nutzer wissen was gekocht werden soll.
+
+![](https://github.com/astrutz/projekt1-sose21/blob/master/docs/Screenshots%20Prototype/screen_6.JPG)
+
+
 ### PoC 3: Vorschläge von Challenges durch den Bot anhand der Essensvorlieben
 
 Dieser PoC wurde bereits vor Beginn der Umsetzung als optional gekennzeichnet, da er zum Einen nur ein mittlere Priorität für das Projekt aufweist und zum anderen zeitlich nicht mehr umsetzbar war. Um diesen PoC zu verwirklichen müsste eine Datenbank mit Challenges erstellt werden, die bestimmte Zutaten und Eigenschaften aufweist. Nach der Abstimmung von Vorschlägen wurde das System innerhalb der Datenbank nach Challenges suchen, die auf die im Rezept enthaltenen Lebensmittel zugeschnitten sind. Diese Challenge würde akzeptiert oder abgelehnt werden, wobei das Ergebnis vom System im Backend gespeichert wird.
