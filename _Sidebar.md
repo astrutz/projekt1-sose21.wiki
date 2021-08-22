@@ -15,7 +15,7 @@
 * [Art Museum und Kritik](Art-Museum-und-Kritik)
 * [Storyboard](Storyboard)
 
-### [Tag 3](Tag-3---Prototyp)
+### [Tag 3 - Prototyp](Tag-3---Prototyp)
 
 ### [Tag 4](Tag-4)
 * [User Tests](User-Tests)
