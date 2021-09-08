@@ -1,0 +1,1 @@
+Zum Abschluss des Design Sprints wurden der Wrap-Up durchgeführt und der Prozess des Design Sprints reflektiert.
