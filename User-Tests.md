@@ -1,23 +1,45 @@
+Die User Tests wurden über Zoom durchgeführt und mit dem Aufnahme-Tool für eine spätere Nachbereitung aufgezeichnet. Es wurde versucht eine diverse Probandengruppe zu finden. Basis war allerdings, dass die Personen involviert im Einkaufs- und/oder Kochprozess ihres Haushalts sind oder in sehr naher Zukunft sein werden. So sollte sichergestellt werden, dass es für jede Testperson eine Relevanz zum Thema gab. 
+
+Für die User Tests wurde die Methode des Think Aloud verwendet. Allen Test-Usern wurde der Link zum Design-Prototypen zur Verfügung gestellt und die Aufgabe gegeben sich eine Einkaufsliste für den nächsten Einkauf ausgeben zu lassen. Der Hälfte der Probanden wurde dabei die Prämisse erläutert, um herauszufinden, ob das Ziel der Applikation für den Nutzer direkt erfassbar ist oder nicht. Während des Think Alouds wurde nur von der befragenden Person interveniert, wenn der User sichtbar Schwierigkeiten hatte die Aufgabe zu erfüllen, oder wenn vom User Fragen gestellt wurden. Während des ersten Teils notierte sich die befragende Person Anmerkungen in Bezug auf einen Befragungsleitfaden. Erreichte ein Test-User das Ziel seiner Aufgabe, so wurde in einen Befragungsteil übergegangen. Hierbei wurden den Probanden die Fragen aus dem Leitfaden gestellt, sofern nicht schon durch das Think Aloud beantwortet. Abschließend konnten alle Personen konkrete Verbesserungsvorschläge äußern.
+
+## Befragungsleitfaden/Taking Notes
+1. Versteht der User das generelle Konzept?
+2. Weiß der User was das Ziel der Anwendung ist?
+3. Findet der User das Chat-Feature?
+4. Kann der User das Voting verstehen/daran teilnehmen?
+5. Welchen Eindruck hat der User vom Bot?
+6. Wie nimmt der User den Ablauf (Voting - Vorschlag durch Bot - Einkaufsliste) wahr?
+7. Wie schnell ist der User "versiert" im Umgang mit der App?
+8. Wo hält sich der User länger auf oder legt besonderen Fokus?
+9. Würde der User das System selbst nutzen wollen?
+10. Wie sinnvoll erachtet der User die Idee?
+11. Verbesserungsvorschläge des Users
+12. Eigener Kommentar: genereller Eindruck
+13. Eigener Kommentar: Wichtiges Feedback, Entdeckungen
+14. Eigener Kommentar: Neue Ideen
+
+Den vollständigen Leitfaden und die farbkodierte Antworten der Probanden finden Sie [hier](https://miro.com/app/board/o9J_lAe4gIE=/).
+
 ## Testpersonen
 ### Pascal Schmal:
 * Interview am 09.07. 11:00 Uhr
 * 51 Jahre, Projektleiter IT, kauft für Familie ein
-* ohne vorherige Einweisung in das Tool
+* ohne vorherige Einweisung in die Prämisse der Applikation
 
 ### Laura Möllers:
 * Interview am 10.07. 09:00 Uhr
 * 26 Jahre, Studierende, kauft für Haushalt ein, kocht hauptsächlich für den Haushalt, möchte Abfall reduzieren
-* mit vorheriger Enweisung in das Tool
+* mit vorheriger Enweisung in die Prämisse der Applikation
 
 ### Dominik Deimel:
 * Interview am 10.07. 14:00 Uhr
 * 25 Jahre, Studierender, kauft für sich ein
-* mit vorheriger Einweisung in das Tool
+* mit vorheriger Einweisung in die Prämisse der Applikation
 
 ### Sascha Möllers:
 * Interview am 11.07. 17:00 Uhr
 * 23 Jahre, Entwickler, kocht sporadisch, kurz vor Auszug in erste eigene Wohnung
-* ohne vorherige Einwesung in das Tool
+* ohne vorherige Einwesung in die Prämisse der Applikation
 
 ## User Test
 |                                                                                             | Pascal Schmal                                                                                                                                                                                                                                                                                                                                                                                                    | Laura Möllers                                                                                                                                                                                                                                                                                                                                                          | Dominik Deimel                                                                                                                                                                                                                                                                                               | Sascha Möllers                                                                                                                                                                                                                                                                                                                                                                |
