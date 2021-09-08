@@ -2,7 +2,7 @@ An Tag 4 ging es darum den umgesetzten Design-Prototypen User Tests zu unterzieh
 
 ## Erarbeitete Artefakte am Ende des Tages
 - [User Tests](https://github.com/astrutz/projekt1-sose21/wiki/User-Tests)
-- [Wrap-Up und Sprint Reflexion](https://github.com/astrutz/projekt1-sose21/wiki/Reflexion)
+- [Wrap-Up und Sprint Reflexion](https://github.com/astrutz/projekt1-sose21/wiki/Sprint-Reflexion)
 
 ## Reflexion Tag 4
 
