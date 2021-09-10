@@ -8,4 +8,4 @@ Das Four-Part-Sketching besteht aus vier Bestandteilen, die die Mitglieder des T
 
 ***
 
-Die Four-Part-Sketches aller Teilnehmer können dem [Miroboard](https://miro.com/app/board/o9J_lAe4gIE=/) entnommen werden.
+Die Four-Part-Sketches aller Teilnehmer können dem [Miroboard](https://miro.com/app/board/o9J_l1PLCyo=/) entnommen werden.
