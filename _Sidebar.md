@@ -1,6 +1,6 @@
 ## Design Sprint
 
-[Link zum Miroboard](https://miro.com/app/board/o9J_lAe4gIE=/)
+[Link zum Miroboard](https://miro.com/app/board/o9J_l1PLCyo=/)
 
 ### [Tag 1](Tag-1)
 * [Long Term Goal](Long-Term-Goal)  
