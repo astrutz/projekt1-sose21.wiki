@@ -4,4 +4,4 @@ Nach der Festlegung des Konzepts für den zu entwickelnden Prototypen versuchte 
 
 ***
 
-Eine detailliertere Ansicht des Storyboards sowie der einzelnen Schritte des User Flows kann dem [Miroboard](https://miro.com/app/board/o9J_lAe4gIE=/) entnommen werden.
+Eine detailliertere Ansicht des Storyboards sowie der einzelnen Schritte des User Flows kann dem [Miroboard](https://miro.com/app/board/o9J_l1PLCyo=/) entnommen werden.
