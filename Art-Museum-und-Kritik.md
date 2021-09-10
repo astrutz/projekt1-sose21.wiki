@@ -17,4 +17,4 @@ Um ein finales Konzept für den Prototypen festzulegen, stimmte das Team in eine
 
 ***
 
-Die Fragen und Abstimmung zu den verschiedenen Vorschlägen können dem [Miroboard](https://miro.com/app/board/o9J_lAe4gIE=/) entnommen werden.
+Die Fragen und Abstimmung zu den verschiedenen Vorschlägen können dem [Miroboard](https://miro.com/app/board/o9J_l1PLCyo=/) entnommen werden.
