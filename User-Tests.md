@@ -18,7 +18,7 @@ Für die User Tests wurde die Methode des Think Aloud verwendet. Allen Test-User
 13. Eigener Kommentar: Wichtiges Feedback, Entdeckungen
 14. Eigener Kommentar: Neue Ideen
 
-Den vollständigen Leitfaden und die farbkodierte Antworten der Probanden finden Sie [hier](https://miro.com/app/board/o9J_lAe4gIE=/).
+Den vollständigen Leitfaden und die farbkodierte Antworten der Probanden finden Sie im [Miroboard](https://miro.com/app/board/o9J_l1PLCyo=/).
 
 ## Testpersonen
 ### Pascal Schmal:
