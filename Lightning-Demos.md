@@ -4,4 +4,4 @@ Während der Vorstellung waren die anderen Teammitglieder jeweils dazu angehalte
 
 ***
 
-Die ausführlichen Lightning Demos können dem [Miroboard](https://miro.com/app/board/o9J_lAe4gIE=/) entnommen werden.
+Die ausführlichen Lightning Demos können dem [Miroboard](https://miro.com/app/board/o9J_l1PLCyo=/) entnommen werden.
