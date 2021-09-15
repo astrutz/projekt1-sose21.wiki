@@ -33,7 +33,7 @@ Im ersten Schritt der Nutzeranalyse wurden User Profiles für die einzelnen Benu
 | Frustrationen   | <ul><li>Rückgehende Kundenzahlen aufgrund eines größer werdenden Bewusstseins für Nachhaltigkeit und Reduktion</li><li>Große Mengen an Lebensmitteln vernichten zu müssen aufgrund verschiedener Umstände</li></ul>| 
 | Konsumverhalten | Beliebig           |
 
-## Lebensmittelverkäufer/Gewerblicher Verschwender
+## Produktionskette/Gewerblicher Verschwender
 | Merkmal         | Merkmalsausprägung |
 | --------------- | ------------------ |
 | Alter           | Beliebig           |
