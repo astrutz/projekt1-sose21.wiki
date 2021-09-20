@@ -1,7 +1,5 @@
 ## Design Sprint
 
-[Link zum Miroboard](https://miro.com/app/board/o9J_l1PLCyo=/)
-
 ### [Tag 1](Tag-1)
 * [Long Term Goal](Long-Term-Goal)  
 * [Sprint-Questions](Sprint-Fragen)  
@@ -61,8 +59,3 @@
 [Systemarchitektur](Systemarchitektur)  
 [Spezifikation der PoC](Spezifikation-der-PoC)  
 [Implementierte PoC](Implementierte-PoC)   
-
-### Meilenstein 6
-[Fazit](Fazit)  
-[Ergebnisse kritisch einordnen](Ergebnisse-kritisch-einordnen)  
-[Ausblick](Ausblick)  
