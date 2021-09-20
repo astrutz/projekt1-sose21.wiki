@@ -25,73 +25,46 @@
 
 [Glossar](Glossar)
 
-### Meilenstein 1
-#### Projektauftakt
+### Projektauftakt
 [Letter of Intent](Letter-of-Intent)  
 [Projektplan](Projektplan)
 
-#### Problemanalyse
+### Meilenstein 1
 [Nutzungsproblem](Nutzungsproblem)  
 [Marktrecherche](Marktrecherche)  
-
-#### Domänenanalyse
 [Domänenmodell](Domänenmodell)  
 [Prozessmodell](Prozessmodell)  
-[Risikoanalyse](Risikoanalyse)  
 [Stakeholderanalyse](Stakeholderanalyse)
-
-#### Kontextspezifikation
 [User Profiles](User-Profiles)  
 [Persona](Persona)  
 
 ### Meilenstein 2
-
-#### Zielhierarchie
 [Ziele](Ziele)  
-
-#### Vision
 [Vision und SWOT-Analyse](Vision)  
-
-#### [Evaluationsleitfaden](Evaluationsleitfaden)
+[Evaluationsleitfaden](Evaluationsleitfaden)
+[Risikoanalyse](Risikoanalyse)  
 
 ### Meilenstein 3
-
-#### Erfordernisse
 [Erfordernisse](Erfordernisse) 
-
-#### Anforderungen
+[Szenarien](Szenarien)
 [Anforderungen](Anforderungen) 
 
 ### Meilenstein 4
-
-#### Conceptual Design
 [Use Cases](Use-Cases)  
 [Content Model](Content-Model)  
 [Navigation Model](Navigation-Model)  
 [Systemcharakter](Systemcharakter)  
-
-#### Interaktionen
-#### Visualisierungen
-#### Evaluation Conceptual Design
+Interaction Design
 [Evaluation des Conceptual Designs anhand der Ziele](Evaluation-des-Conceptual-Designs-anhand-der-Ziele)  
 [Claimsanalyse des Conceptual Designs](Claimsanalyse-des-Conceptual-Designs)  
 
 ### Meilenstein 5
-
-#### Systemarchitektur
 [Technologieauswahl](Technologieauswahl)  
 [Systemarchitektur](Systemarchitektur) 
-
-#### Implementation PoC
 [Spezifikation der PoC](Spezifikation-der-PoC)  
 [Implementierte PoC](Implementierte-PoC)   
 
 ### Meilenstein 6
-
-#### Ausblick
 [Fazit](Fazit)  
 [Ergebnisse kritisch einordnen](Ergebnisse-kritisch-einordnen)  
 [Ausblick](Ausblick)  
-
-#### Konsolidierung
-#### Präsentation
