@@ -32,7 +32,7 @@
 [Marktrecherche](Marktrecherche)  
 [Domänenmodell](Domänenmodell)  
 [Prozessmodell](Prozessmodell)  
-[Stakeholderanalyse](Stakeholderanalyse)
+[Stakeholderanalyse](Stakeholderanalyse)  
 [User Profiles](User-Profiles)  
 [Persona](Persona)  
 
@@ -53,8 +53,8 @@
 [Navigation Model](Navigation-Model)  
 [Systemcharakter](Systemcharakter)  
 [Interaction Design](Interaction-Design)  
-[Evaluation des Conceptual Designs anhand der Ziele](Evaluation-des-Conceptual-Designs-anhand-der-Ziele)  
-[Claimsanalyse des Conceptual Designs](Claimsanalyse-des-Conceptual-Designs)  
+[Evaluation anhand der Ziele](Evaluation-des-Conceptual-Designs-anhand-der-Ziele)  
+[Evaluation anhand Claimsanalyse](Claimsanalyse-des-Conceptual-Designs)  
 
 ### Meilenstein 5
 [Technologieauswahl](Technologieauswahl)  
