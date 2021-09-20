@@ -23,8 +23,6 @@
 
 ## Projekt I
 
-[Glossar](Glossar)
-
 ### Projektauftakt
 [Letter of Intent](Letter-of-Intent)  
 [Projektplan](Projektplan)
@@ -46,7 +44,7 @@
 
 ### Meilenstein 3
 [Erfordernisse](Erfordernisse) 
-[Szenarien](Szenarien)
+[Szenarien](Szenarien) 
 [Anforderungen](Anforderungen) 
 
 ### Meilenstein 4
@@ -54,7 +52,7 @@
 [Content Model](Content-Model)  
 [Navigation Model](Navigation-Model)  
 [Systemcharakter](Systemcharakter)  
-Interaction Design
+Interaction Design 
 [Evaluation des Conceptual Designs anhand der Ziele](Evaluation-des-Conceptual-Designs-anhand-der-Ziele)  
 [Claimsanalyse des Conceptual Designs](Claimsanalyse-des-Conceptual-Designs)  
 
