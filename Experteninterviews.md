@@ -107,6 +107,29 @@ Aus der Gruppe der kontaktierten Personen meldeten sich zwei Personen zurück un
 
 Auf einen dritten Experten aus der Gruppe der _Teilhaber von digitalen Lösungen_ wurde verzichtet, da die Befürchtung im Raum stand durch das Interview konzeptionell und/oder technologisch bei der Konzeptionierung des eigenen Systems beeinflusst zu werden.
 
-### Interviewleitfaden Olga Witt
+### Interviewleitfaden
 
-### Interviewleitfaden Frank Waskow
+Für die Experteninterviews wurde der folgende Interviewleitfaden genutzt. Die Interviews sollten dabei einen zeitlichen Rahmen von 20 bis 30 Minuten besitzen und besonders sogenannte Blindspots, also tote Winkel in der Recherche aufzeigen. Diese Blindspots können als Wissenslücken interpretiert werden, wobei die Interviews speziell so gestaltet sind, damit diese Blindspots entdeckt werden können. Die Strategie ist dabei so wenig gezielte Fragen zu stellen wie nur möglich und den Redeanteil der interviewten Person so groß wie möglich zu halten. Falls eine Thematik oder ein Stichwort nicht bekannt sein sollte, so wurde von dem Interviewführenden genauer auf dieses eingegangen, um den Blindspot zu schließen.
+
+**1. Einleitung:**
+- Vorstellung Projekt Team und Projekt-Konzept  
+  - Ziel und Vision vorstellen
+- Design-Sprint sehr kurz erklären
+
+**2. Thematik bezogenen Fragen:**  
+
+1. Was hat Sie bewegt sich für die Verminderung von Food-Waste einzusetzen?  
+2. Welcher Umstand in Bezug auf Lebensmittelverschwendung sollte jedem bekannt sein (z.B. bei Plastik: dass nicht jedes Plastik gleich recyclebar ist)?  
+3. Was denken Sie welche Personen derzeit das größte Interesse an der Reduzierung von Food-Waste haben?  
+4. Was passiert derzeit mit Lebensmitteln/ wie ist der Status Quo gerade?  
+5. Welche Maßnahmen sollen ergriffen werden, um Lebensmittelverschwendung zu minimieren?  
+6. Welcher Maßnahme würden sie den größten Erfolg bzw. das größte Potential zusprechen, Food-Waste im privaten Rahmen zu verhindern und warum?  
+ a. Was halten sie von Maßnahmen von Kühlschrankinventarisierung?  
+ b. Was halten sie von Behaviour-Change Modellen?  
+7. Welche Produkte gibt es, den Konsumenten in der Verringerung von Food Waste zu unterstützen?  
+ _Optional:_  
+ a. Welche Erwartungen/ Punkte sollte ein System mitbringen, damit die Applikation empfehlenswert wird?  
+8. Haben sie weitere Anmerkungen für uns?  
+ a. Bitten sie die Expertin alles zu erklären, was sie über das Problem weiß  
+
+
