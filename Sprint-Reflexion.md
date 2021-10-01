@@ -1,4 +1,4 @@
-Zum Abschluss des Design Sprints wurden der Wrap-Up durchgeführt und der Prozess des Design Sprints reflektiert.
+Zum Abschluss des Design Sprints wurden der Wrap-Up durchgeführt und dadurch der Prozess des Design Sprints reflektiert.
 
 ## Wrap-Up
 ### 1. Lernziel #1
