@@ -15,7 +15,7 @@ Die evaluierten Designideen wurden in Meilenstein fünf zum Teil in Form von Pro
 
 Der letzte Meilenstein beschäftigte sich mit dem organisatorischen Abschluss des Projektes, also einem Rückblick auf das Projekt und auf die Elemente, die eventuell mit Hilfe einer kritischen Untersuchung in Folgeprojekten noch verbessert werden könnten.
 
-Die vollständige Dokumentation des Projektkonzepts ist [hier](https://github.com/astrutz/projekt1-sose21/blob/master/docs/P1_Konzept_Lebensmittelverschwendung.pdf)zu finden.
+Die vollständige Dokumentation des Projektkonzepts ist [hier](https://github.com/astrutz/projekt1-sose21/blob/master/docs/P1_Konzept_Lebensmittelverschwendung.pdf) zu finden.
 
 ***
 
